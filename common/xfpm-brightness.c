@@ -34,7 +34,7 @@
 #endif
 
 #ifdef HAVE_MATH_H
-#include <math.h>
+#include <tgmath.h>
 #endif
 
 #define get_instance_private(instance) \
@@ -174,7 +174,7 @@ xfpm_brightness_set_step_count (XfpmBrightness *brightness,
   delta = priv->max_level - priv->hw_min_level;
   priv->use_exp_step = exponential;
   priv->step = (delta < (count * 2)) ? 1 : (delta / count);
-  priv->exp_step = powf (delta, 1.0 / count);
+  priv->exp_step = pow (delta, 1.0 / count);
 }
 
 gboolean

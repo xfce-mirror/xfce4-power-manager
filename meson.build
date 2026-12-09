@@ -153,6 +153,7 @@ headers = [
   'stdlib.h',
   'signal.h',
   'string.h',
+  'tgmath.h',
   'unistd.h',
 ]
 foreach header : headers
