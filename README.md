@@ -34,6 +34,7 @@ See [NEWS](https://gitlab.xfce.org/xfce/xfce4-power-manager/-/blob/master/NEWS) 
 
 From source: 
 
+    % git clone --recurse-submodules https://gitlab.xfce.org/xfce/xfce4-power-manager.git
     % cd xfce4-power-manager
     % meson setup build
     % meson compile -C build
