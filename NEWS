@@ -1,3 +1,91 @@
+4.21.2 (2026-12-15)
+======
+- gobject-linter: Fix use_tgmath
+- Add git command to clone submodules in README
+- I18n: Update po/LINGUAS list
+- Add support for Suspend then Hibernate as a sleep option
+- backlight: Round the brightness percentage
+- Add D-Bus methods to get and set the screen brightness
+- I18n: Update po/LINGUAS list
+- backlight: Fix percentage calculation
+- On FreeBSD `sys/user.h` requires `sys/types.h` being included before 
+it
+- Define `backlight_helper_get_switch` before use
+- Avoid unnecessary g_strdup_printf
+- gobject-linter: Fix use_g_source_once
+- gobject-linter: Fix use_g_set_str
+- gobject-linter: Fix use_explicit_default_flags
+- build: Bump requirements for Xfce 4.22
+- power: Fix inhibition dialog respose handling
+- build: Move privileged helpers to LIBEXECDIR
+- build: Bump dependency min version and remove dead code
+- Use XfceSessionClient instead of XfceSMClient
+- about-dialog: Fix app name
+- gobject-linter: Fix use_clear_functions
+- gobject-linter: Fix unnecessary_null_check
+- settings: Simplify icon handling in device tab
+- Remove G_GNUC_CONST
+- icons: add icons for headphones and headset devices
+- cppcheck: Fix constVariable
+- cppcheck: Fix duplicateConditionalAssign
+- cppcheck: Fix identicalInnerCondition
+- cppcheck: Fix invalidPrintfArgType_sint
+- cppcheck: Fix redundantInitialization
+- cppcheck: Fix unusedStructMember
+- cppcheck: Fix mismatchAllocDealloc
+- cppcheck: Fix knownConditionTrueFalse
+- cppcheck: Fix unreadVariable
+- settings: Reveal show-brightness-popup
+- notify: Fix memory leak
+- notify: Init notifications only in one place
+- gobject-linter: Fix g_param_spec_static_strings
+- gobject-linter: Fix use_clear_functions
+- build: Fix missing link to libdbus in common
+- Refactor brightness notifications and notify when scrolling the plugin
+- brightness: Don't make min level depend on step
+- settings: Move brightness control to display tab
+- brightness: Lower default min brightness to 1%
+- backlight: Apply brightness-slider-min-level to brightness keys too
+- panel-plugin: Fix leaks when getting inhibitors
+- panel-plugin: Enable debug logs if enabled server side
+- panel-plugin: Add an idle inhibitor in presentation mode on wayland
+- power: Improve message when sleep is inhibited
+- inhibit: Remove duplicates from inhibitor list
+- Add entry to the panel plugin menu to clear inhibitors
+- power: Ignore systemd inhibitors when sleep is forced
+- Add setting to inhibit xfpm when a window is fullscreened
+- power: Refactor inhibition a bit
+- Add setting to disable inhibition via dbus
+- Add do-not-disturb setting in presentation mode
+- settings: Reveal presentation mode
+- power: Remove unused dbus connection object
+- build: Bump wayland-protocols min version
+- Fix previous commit
+- Cleanup and formatting suggested by gobject-linter
+- Remove undesired 'n' in logs
+- settings: Update sleep mode allowed values
+- settings: Remove sleep mode combobox tooltips
+- settings: Add shutdown as sleep mode when inactive
+- I18n: Update po/LINGUAS list
+- panel-plugin: Track icon theme change
+- panel-plugin: Remove dead code
+- panel-plugin: Update icon size when needed
+- build: Do not display full path in generated headers
+- backlight-helper: Fix brightness control device selection logic
+- Use percent symbol instead of "percent"
+- Translation Updates:
+  Albanian, Arabic, Armenian (Armenia), Asturian, Basque, Belarusian,
+  Bulgarian, Catalan, Chinese (China), Chinese (Hong Kong), Chinese
+  (Taiwan), Croatian, Czech, Danish, Dutch, Eastern Armenian, English
+  (Australia), English (Canada), English (United Kingdom), Estonian,
+  Finnish, French, Galician, Georgian, German, Greek, Hebrew,
+  Hungarian, Icelandic, Indonesian, Interlingue, Italian, Japanese,
+  Kannada, Kazakh, Korean, Lao, Latin, Latvian, Lithuanian, Malay,
+  Norwegian Bokmål, Norwegian Nynorsk, Occitan (post 1500), Polish,
+  Portuguese, Portuguese (Brazil), Romanian, Russian, Serbian, Slovak,
+  Slovenian, Spanish, Swedish, Tatar, Telugu, Thai, Turkish, Ukrainian,
+  Uyghur, Vietnamese
+
 4.21.1 (2025-12-29)
 ======
 - build: Rename POTFILES.in to POTFILES
