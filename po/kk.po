@@ -25,11 +25,11 @@ msgstr "Ешқашан"
 
 #: data/interfaces/xfpm-settings.ui:105
 msgid "When the screensaver is activated"
-msgstr "Экран қорғаушысы белсендірілген кезде"
+msgstr "Экран сақтағыш іске қосылғанда"
 
 #: data/interfaces/xfpm-settings.ui:109
 msgid "When the screensaver is deactivated"
-msgstr "Экран қорғаушысы белсендірілмеген кезде"
+msgstr "Экран сақтағыш сөнгенде"
 
 #: data/interfaces/xfpm-settings.ui:120 data/interfaces/xfpm-settings.ui:131
 #: data/interfaces/xfpm-settings.ui:142 data/interfaces/xfpm-settings.ui:153
@@ -37,7 +37,7 @@ msgstr "Экран қорғаушысы белсендірілмеген кез�
 #: data/interfaces/xfpm-settings.ui:186 data/interfaces/xfpm-settings.ui:197
 #: data/interfaces/xfpm-settings.ui:208 data/interfaces/xfpm-settings.ui:219
 msgid "Nothing"
-msgstr "Ешнәрсе"
+msgstr "Ештеңе"
 
 #: data/interfaces/xfpm-settings.ui:253
 #: settings/xfce4-power-manager-settings.desktop.in:4
@@ -46,7 +46,7 @@ msgstr "Ешнәрсе"
 #: src/xfpm-power.c:838 src/xfpm-battery.c:177
 #: src/xfce4-power-manager.desktop.in:3
 msgid "Power Manager"
-msgstr "Электр қоректендіру басқарушысы"
+msgstr "Қуат басқарушысы"
 
 #: data/interfaces/xfpm-settings.ui:268
 #: panel-plugin/power-manager-dialog.c:186
@@ -55,7 +55,7 @@ msgstr "Кө_мек"
 
 #: data/interfaces/xfpm-settings.ui:284
 msgid "_Screensaver Management"
-msgstr "Экран қорғаушы_сын басқару"
+msgstr "Экран _сақтағышты басқару"
 
 #: data/interfaces/xfpm-settings.ui:300
 #: panel-plugin/power-manager-dialog.c:187
@@ -64,19 +64,19 @@ msgstr "_Жабу"
 
 #: data/interfaces/xfpm-settings.ui:362
 msgid "When power button is pressed:"
-msgstr "Эл. қорек батырмасы басылса:"
+msgstr "Қуат батырмасын басқанда:"
 
 #: data/interfaces/xfpm-settings.ui:374
 msgid "When sleep button is pressed:"
-msgstr "Ұйықтату батырмасы басылса:"
+msgstr "Ұйқы режимі батырмасын басқанда:"
 
 #: data/interfaces/xfpm-settings.ui:386
 msgid "When hibernate button is pressed:"
-msgstr "Гибернация батырмасы басылса:"
+msgstr "Гибернация батырмасын басқанда:"
 
 #: data/interfaces/xfpm-settings.ui:398
 msgid "When battery button is pressed:"
-msgstr "Батарея батырмасы басылса:"
+msgstr "Батарея батырмасын басқанда:"
 
 #: data/interfaces/xfpm-settings.ui:487
 msgid "<b>Buttons</b>"
@@ -84,15 +84,15 @@ msgstr "<b>Батырмалар</b>"
 
 #: data/interfaces/xfpm-settings.ui:521
 msgid "Status notifications"
-msgstr "Қалып-күй хабарламалары"
+msgstr "Қалып-күй туралы хабарландырулар"
 
 #: data/interfaces/xfpm-settings.ui:559
 msgid "Brightness notifications"
-msgstr "Жарықтық хабарландырулары"
+msgstr "Жарықтық туралы хабарландырулар"
 
 #: data/interfaces/xfpm-settings.ui:595
 msgid "<b>Appearance</b>"
-msgstr "<b>Сыртқы түрі</b>"
+msgstr "<b>Сыртқы көрініс</b>"
 
 #: data/interfaces/xfpm-settings.ui:625
 msgid ""
@@ -100,15 +100,15 @@ msgid ""
 "xfce4-power-manager, such as when you're watching a video in a web browser. "
 "These applications may fail to send an un-inhibit request afterward, so you "
 "may want to disable this if you encounter recurring issues."
-msgstr "Бұл — қолданбалардың xfce4-power-manager басқарушысына, мысалы, веб-браузерде видео көріп жатқан кезде, тежеу сұрауларын жіберу механизмі. Бұл қолданбалар кейінірек тежеуді алып тастау сұрауын жібере алмай қалуы мүмкін, сондықтан қайталанатын мәселелерге тап болсаңыз, бұны сөндіруді қалауыңыз мүмкін."
+msgstr "Мысалы, веб-браузерде видео көргенде қолданбалар осы механизм арқылы xfce4-power-manager қызметіне қуатты үнемдеу әрекеттерін уақытша тоқтату туралы сұрау жібереді. Кейде қолданбалар кейін бұл шектеуді алып тастау туралы сұрау жібере алмайды. Мәселе қайталанса, осы мүмкіндікті сөндіріп көріңіз."
 
 #: data/interfaces/xfpm-settings.ui:630
 msgid "Inhibition via D-Bus"
-msgstr "D-Bus арқылы тежеу"
+msgstr "D-Bus арқылы қуатты үнемдеуді уақытша тоқтату"
 
 #: data/interfaces/xfpm-settings.ui:667
 msgid "Inhibit when a window is fullscreened"
-msgstr "Терезе толық экранда болғанда тежеу"
+msgstr "Терезе толық экранда болғанда қуатты үнемдеуді уақытша тоқтату"
 
 #: data/interfaces/xfpm-settings.ui:704
 msgid "Presentation mode"
@@ -120,7 +120,7 @@ msgstr "Жұмыс үстелі хабарландыруларын сөндір�
 
 #: data/interfaces/xfpm-settings.ui:777
 msgid "<b>Inhibition</b>"
-msgstr "<b>Тежеу</b>"
+msgstr "<b>Қуатты үнемдеуді уақытша тоқтату</b>"
 
 #: data/interfaces/xfpm-settings.ui:797
 msgid "General"
@@ -128,15 +128,15 @@ msgstr "Жалпы"
 
 #: data/interfaces/xfpm-settings.ui:842 data/interfaces/xfpm-settings.ui:1106
 msgid "When inactive for"
-msgstr "Белсенді емес уақыты келесідей"
+msgstr "Әрекетсіздік ұзақтығы"
 
 #: data/interfaces/xfpm-settings.ui:914 data/interfaces/xfpm-settings.ui:1178
 msgid "System sleep mode:"
-msgstr "Жүйенің ұйқы түрі:"
+msgstr "Жүйенің ұйқы режимі:"
 
 #: data/interfaces/xfpm-settings.ui:926 data/interfaces/xfpm-settings.ui:1190
 msgid "<b>System power saving</b>"
-msgstr "<b>Жүйелік эл. қорегін сақтау</b>"
+msgstr "<b>Жүйенің қуат үнемдеуі</b>"
 
 #: data/interfaces/xfpm-settings.ui:941 data/interfaces/xfpm-settings.ui:1091
 msgid "<b>Laptop Lid</b>"
@@ -144,28 +144,28 @@ msgstr "<b>Ноутбук қақпағы</b>"
 
 #: data/interfaces/xfpm-settings.ui:956 data/interfaces/xfpm-settings.ui:1046
 msgid "When laptop lid is closed:"
-msgstr "Ноутбук қақпағы жабылса:"
+msgstr "Ноутбук қақпағын жапқанда:"
 
 #: data/interfaces/xfpm-settings.ui:983 data/interfaces/xfpm-settings.ui:1073
 msgid "Execute action if an external display is connected"
-msgstr "Сыртқы экран қосылса әрекетті орындау"
+msgstr "Сыртқы дисплей қосылғанда әрекетті орындау"
 
 #: data/interfaces/xfpm-settings.ui:1000 data/interfaces/xfpm-settings.ui:1204
 msgid "<b>Power profile</b>"
-msgstr "<b>Эл. қорек профилі</b>"
+msgstr "<b>Қуат профилі</b>"
 
 #: data/interfaces/xfpm-settings.ui:1032 data/interfaces/xfpm-settings.ui:1768
 msgid "On battery"
-msgstr "Батареядан"
+msgstr "Батареямен жұмыс істегенде"
 
 #: data/interfaces/xfpm-settings.ui:1236 data/interfaces/xfpm-settings.ui:2021
 #: common/xfpm-power-common.c:415
 msgid "Plugged in"
-msgstr "Эл. желісінде"
+msgstr "Электр желісіне қосылғанда"
 
 #: data/interfaces/xfpm-settings.ui:1272
 msgid "Critical battery power level:"
-msgstr "Батарея зарядының критикалық шамасы:"
+msgstr "Батарея зарядының критикалық деңгейі:"
 
 #: data/interfaces/xfpm-settings.ui:1302 settings/xfpm-settings.c:227
 msgid "%"
@@ -173,15 +173,15 @@ msgstr "%"
 
 #: data/interfaces/xfpm-settings.ui:1339
 msgid "On critical battery power:"
-msgstr "Батарея заряды критикалық болған кезде:"
+msgstr "Батарея заряды критикалық деңгейге түскенде:"
 
 #: data/interfaces/xfpm-settings.ui:1378
 msgid "<b>Critical power</b>"
-msgstr "<b>Критикалық заряд</b>"
+msgstr "<b>Зарядтың критикалық деңгейі</b>"
 
 #: data/interfaces/xfpm-settings.ui:1407
 msgid "Lock screen when system is going to sleep"
-msgstr "Жүйе ұйықтауға өткен кезде, экранды бұғаттау"
+msgstr "Жүйе ұйқы режиміне өткенде экранды құлыптау"
 
 #: data/interfaces/xfpm-settings.ui:1426
 msgid "<b>Security</b>"
@@ -189,37 +189,37 @@ msgstr "<b>Қауіпсіздік</b>"
 
 #: data/interfaces/xfpm-settings.ui:1446
 msgid "System"
-msgstr "Жүйелік"
+msgstr "Жүйе"
 
 #: data/interfaces/xfpm-settings.ui:1485
 msgid "<b>Display power management</b>"
-msgstr "<b>Экранның қорегін басқару</b>"
+msgstr "<b>Дисплей қуатын басқару</b>"
 
 #: data/interfaces/xfpm-settings.ui:1498
 msgid ""
 "Let the power manager handle display power management (DPMS) instead of the "
 "display server"
-msgstr "Экранның тұтыну қорегін (DPMS) экран сервері емес, эл. қорегі басқарушысы басқаруды рұқсат ету"
+msgstr "Дисплей қуатын басқаруды (DPMS) дисплей серверінің орнына қуат басқарушысына тапсыру"
 
 #: data/interfaces/xfpm-settings.ui:1573 data/interfaces/xfpm-settings.ui:1782
 msgid "Put to sleep after"
-msgstr "Ұйықтату уақыты"
+msgstr "Ұйқы режиміне дейінгі уақыт"
 
 #: data/interfaces/xfpm-settings.ui:1586 data/interfaces/xfpm-settings.ui:1795
 msgid "Switch off after"
-msgstr "Сөндіру уақыты"
+msgstr "Сөндіруге дейінгі уақыт"
 
 #: data/interfaces/xfpm-settings.ui:1643 data/interfaces/xfpm-settings.ui:1824
 msgid "On inactivity reduce to"
-msgstr "Белсенді емес кезде дейін азайту"
+msgstr "Әрекетсіз кезде жарықтықты мына деңгейге дейін азайту"
 
 #: data/interfaces/xfpm-settings.ui:1656 data/interfaces/xfpm-settings.ui:1837
 msgid "Reduce after"
-msgstr "Кейін азайту"
+msgstr "Жарықтықты азайтуға дейінгі уақыт"
 
 #: data/interfaces/xfpm-settings.ui:1755 data/interfaces/xfpm-settings.ui:1808
 msgid "<b>Brightness reduction</b>"
-msgstr "<b>Жарықтылықты азайту</b>"
+msgstr "<b>Жарықтықты азайту</b>"
 
 #: data/interfaces/xfpm-settings.ui:2043
 msgid "<b>Manual brightness control</b>"
@@ -227,11 +227,11 @@ msgstr "<b>Жарықтықты қолмен басқару</b>"
 
 #: data/interfaces/xfpm-settings.ui:2057
 msgid "Handle display brightness _keys"
-msgstr "Экранның жарықтылық _пернелерін өңдеу"
+msgstr "Дисплей жарықтығын реттеу _пернелерін өңдеу"
 
 #: data/interfaces/xfpm-settings.ui:2086
 msgid "Brightness step count:"
-msgstr "Жарықтылық қадамдар саны:"
+msgstr "Жарықтықты реттеу қадамдарының саны:"
 
 #: data/interfaces/xfpm-settings.ui:2117
 msgid "Exponential"
@@ -239,7 +239,7 @@ msgstr "Экспоненциалды"
 
 #: data/interfaces/xfpm-settings.ui:2150
 msgid "Display"
-msgstr "Экран"
+msgstr "Дисплей"
 
 #: settings/xfpm-settings.c:191 settings/xfpm-settings.c:215
 #: settings/xfpm-settings.c:217
@@ -259,22 +259,22 @@ msgstr "секунд"
 #: settings/xfpm-settings.c:400 settings/xfpm-settings.c:516
 #: settings/xfpm-settings.c:671 src/xfpm-power.c:672
 msgid "Suspend"
-msgstr "Ұйықтату"
+msgstr "Кідірту"
 
 #: settings/xfpm-settings.c:406 settings/xfpm-settings.c:522
 #: settings/xfpm-settings.c:677 src/xfpm-power.c:667
 msgid "Hibernate"
-msgstr "Гибернация"
+msgstr "Гибернациялау"
 
 #: settings/xfpm-settings.c:412 settings/xfpm-settings.c:534
 #: settings/xfpm-settings.c:689 src/xfpm-power.c:682
 msgid "Suspend then Hibernate"
-msgstr "Ұйықтату, одан кейін гибернациялау"
+msgstr "Кідірту, содан кейін гибернациялау"
 
 #: settings/xfpm-settings.c:418 settings/xfpm-settings.c:528
 #: settings/xfpm-settings.c:683 src/xfpm-power.c:677
 msgid "Hybrid Sleep"
-msgstr "Гибридті ұйықтату"
+msgstr "Гибридті ұйқы режимі"
 
 #: settings/xfpm-settings.c:424 settings/xfpm-settings.c:538
 #: settings/xfpm-settings.c:695 src/xfpm-power.c:695
@@ -291,15 +291,15 @@ msgstr "Ұйқы режиміне рұқсат етілмеген"
 
 #: settings/xfpm-settings.c:505 settings/xfpm-settings.c:666
 msgid "Do nothing"
-msgstr "Ешнәрсе жасамау"
+msgstr "Ештеңе істемеу"
 
 #: settings/xfpm-settings.c:508
 msgid "Switch off display"
-msgstr "Экранды сөндіру"
+msgstr "Дисплейді сөндіру"
 
 #: settings/xfpm-settings.c:511
 msgid "Lock screen"
-msgstr "Экранды бұғаттау"
+msgstr "Экранды құлыптау"
 
 #: settings/xfpm-settings.c:699
 msgid "Ask"
@@ -307,15 +307,15 @@ msgstr "Сұрау"
 
 #: settings/xfpm-settings.c:791
 msgid "Number of brightness steps available using keys"
-msgstr "Пернелер қолданғанда қолжетерлік жарықтылық қадамдары"
+msgstr "Пернелер арқылы жарықтықты реттеу қадамдарының саны"
 
 #: settings/xfpm-settings.c:866
 msgid "When all the power sources of the computer reach this charge level"
-msgstr "Компьютердің барлық қорек көздері осы зарядталу деңгейіне жетсе"
+msgstr "Компьютердің барлық қуат көздерінің заряды осы деңгейге жеткенде"
 
 #: settings/xfpm-settings.c:880
 msgid "Notify"
-msgstr "Ескерту"
+msgstr "Хабарлау"
 
 #: settings/xfpm-settings.c:893
 #, c-format
@@ -324,15 +324,15 @@ msgid ""
 "trigger its own action before xfce4-power-manager, without being able to "
 "prevent it or know exactly when it will do so. The action triggered by the "
 "system in this case will be: %s."
-msgstr "Мұнда жеткілікті жоғары мәнді орнатқаныңызға көз жеткізіңіз, әйтпесе жүйе оған жол бермеу әрекетін жасай алмай немесе оны қашан жасайтынын білмей, xfce4-power-manager алдында өз әрекетін іске қосады. Бұл жағдайда жүйе іске қосатын әрекет келесідей болады: %s."
+msgstr "Мұнда жеткілікті жоғары мән орнатыңыз. Әйтпесе жүйе өз әрекетін xfce4-power-manager қызметінен бұрын орындайды. Оның нақты қашан орындалатынын білу де, оған жол бермеу де мүмкін болмайды. Бұл жағдайда жүйе мына әрекетті орындайды: %s."
 
 #: settings/xfpm-settings.c:911
 msgid "Hibernate and suspend operations not supported"
-msgstr "Гибернация мен ұйықтату әрекеттеріне қолдау жоқ"
+msgstr "Гибернациялауға және кідіртуге қолдау көрсетілмейді"
 
 #: settings/xfpm-settings.c:916
 msgid "Hibernate and suspend operations not permitted"
-msgstr "Гибернация мен ұйықтату әрекеттеріне рұқсат жоқ"
+msgstr "Гибернациялауға және кідіртуге рұқсат берілмеген"
 
 #: settings/xfpm-settings.c:1109
 msgid "Device"
@@ -344,7 +344,7 @@ msgstr "Түрі"
 
 #: settings/xfpm-settings.c:1137
 msgid "PowerSupply"
-msgstr "Қоректі беру"
+msgstr "Қуат көзі"
 
 #: settings/xfpm-settings.c:1138 src/xfpm-main.c:63
 msgid "True"
@@ -370,11 +370,11 @@ msgstr "Ағымдағы заряд"
 #: settings/xfpm-settings.c:1163 settings/xfpm-settings.c:1175
 #: settings/xfpm-settings.c:1187
 msgid "Wh"
-msgstr "Вт*сағ"
+msgstr "Вт·сағ"
 
 #: settings/xfpm-settings.c:1165
 msgid "Fully charged (design)"
-msgstr "Толық зарядталған (дизайн)"
+msgstr "Толық зарядтағы номиналды сыйымдылық"
 
 #: settings/xfpm-settings.c:1178
 msgid "Fully charged"
@@ -382,7 +382,7 @@ msgstr "Толық зарядталған"
 
 #: settings/xfpm-settings.c:1189
 msgid "Energy empty"
-msgstr "Энергиясы жоқ"
+msgstr "Заряд таусылғандағы энергия"
 
 #. TRANSLATORS: Unit here is Watt
 #: settings/xfpm-settings.c:1197
@@ -391,16 +391,16 @@ msgstr "Вт"
 
 #: settings/xfpm-settings.c:1199
 msgid "Energy rate"
-msgstr "Энергия тұтыну"
+msgstr "Қуат тұтыну жылдамдығы"
 
 #. TRANSLATORS: Unit here is Volt
 #: settings/xfpm-settings.c:1207
 msgid "V"
-msgstr "V"
+msgstr "В"
 
 #: settings/xfpm-settings.c:1209
 msgid "Voltage"
-msgstr "Вольтаж"
+msgstr "Кернеу"
 
 #: settings/xfpm-settings.c:1216
 msgid "Vendor"
@@ -408,11 +408,11 @@ msgstr "Өндіруші"
 
 #: settings/xfpm-settings.c:1221
 msgid "Serial"
-msgstr "Нөмірі"
+msgstr "Сериялық нөмірі"
 
 #: settings/xfpm-settings.c:1510
 msgid "Check your power manager installation"
-msgstr "Өзіңіздің power manager орнатуын тексеріңіз"
+msgstr "Қуат басқарушысының дұрыс орнатылғанын тексеріңіз"
 
 #: settings/xfpm-settings.c:1587
 msgid "Devices"
@@ -424,15 +424,15 @@ msgstr "Баптаулар басқарушысының сокеті"
 
 #: settings/xfpm-settings-app.c:84
 msgid "SOCKET ID"
-msgstr "СОКЕТ ID"
+msgstr "СОКЕТ ИДЕНТИФИКАТОРЫ"
 
 #: settings/xfpm-settings-app.c:85
 msgid "Display a specific device by UpDevice object path"
-msgstr "Құрылғыларды UpDevice объект жолы бойынша көрсету"
+msgstr "Белгілі бір құрылғыны UpDevice объектісінің жолы бойынша көрсету"
 
 #: settings/xfpm-settings-app.c:85
 msgid "UpDevice object path"
-msgstr "UpDevice объект жолы"
+msgstr "UpDevice объектісінің жолы"
 
 #: settings/xfpm-settings-app.c:86 src/xfpm-main.c:243
 msgid "Enable debugging"
@@ -440,7 +440,7 @@ msgstr "Жөндеуді іске қосу"
 
 #: settings/xfpm-settings-app.c:87
 msgid "Display version information"
-msgstr "Нұсқа ақпаратын көрсету"
+msgstr "Нұсқа туралы ақпаратты көрсету"
 
 #: settings/xfpm-settings-app.c:88
 msgid "Cause xfce4-power-manager-settings to quit"
@@ -450,40 +450,40 @@ msgstr "xfce4-power-manager-settings жұмысын аяқтау"
 #: settings/xfpm-settings-app.c:263 settings/xfpm-settings-app.c:278
 #: settings/xfpm-settings-app.c:306 src/xfpm-main.c:399
 msgid "Xfce Power Manager"
-msgstr "Xfce Power Manager"
+msgstr "Xfce қуат басқарушысы"
 
 #: settings/xfpm-settings-app.c:141 settings/xfpm-settings-app.c:184
 #: settings/xfpm-settings-app.c:279 settings/xfpm-settings-app.c:307
 msgid "Failed to connect to power manager"
-msgstr "Эл. қорегін басқарушысына байланысты орнату сәтсіз аяқталды"
+msgstr "Қуат басқарушысына қосылу сәтсіз аяқталды"
 
 #: settings/xfpm-settings-app.c:264
 msgid "Failed to load power manager configuration"
-msgstr "Эл. қорегін басқарушы баптауларын жүктеу сәтсіз аяқталды"
+msgstr "Қуат басқарушысының конфигурациясын жүктеу сәтсіз аяқталды"
 
 #: settings/xfpm-settings-app.c:295
 msgid "Xfce4 Power Manager is not running, do you want to launch it now?"
-msgstr "Xfce4 Power Manager қосулы тұрған жоқ, оны қазір жөнелту керек пе?"
+msgstr "Xfce4 қуат басқарушысы іске қосылмаған. Оны қазір іске қосу керек пе?"
 
 #: settings/xfpm-settings-app.c:393
 #, c-format
 msgid "This is %s version %s, running on Xfce %s.\n"
-msgstr "Бұл %s, нұсқасы %s, Xfce %s нұсқасында орындалуда.\n"
+msgstr "%s бағдарламасының %s нұсқасы Xfce %s ортасында жұмыс істеп тұр.\n"
 
 #: settings/xfpm-settings-app.c:395
 #, c-format
 msgid "Built with GTK+ %d.%d.%d, linked with GTK+ %d.%d.%d."
-msgstr "Жиналған GTK+ %d.%d.%d нұсқасымен, байланысқан GTK+ %d.%d.%d."
+msgstr "GTK+ %d.%d.%d нұсқасымен құрастырылған, GTK+ %d.%d.%d нұсқасымен байланыстырылған."
 
 #: settings/xfce4-power-manager-settings.desktop.in:6
 msgid "Settings for the Xfce Power Manager"
-msgstr "Xfce Power Manager баптаулары"
+msgstr "Xfce қуат басқарушысының баптаулары"
 
 #: settings/xfce4-power-manager-settings.desktop.in:12
 msgid ""
 "settings;preferences;buttons;sleep;hibernate;battery;suspend;shutdown;brightness;laptop"
 " lid;lock screen;plugged in;saving;critical;"
-msgstr "баптаулар;қалаулар;батырмалар;ұйықтату;гибернация;батарея;күту;сөндіру;жарықтылық;ноутбук қақпағы;блоктау экраны;қорекке қосылған;үнемдеу;критикалық;"
+msgstr "баптаулар;батырмалар;ұйқы режимі;гибернация;батарея;кідірту;сөндіру;жарықтық;ноутбук қақпағы;экранды құлыптау;электр желісіне қосылған;үнемдеу;критикалық;"
 
 #: common/xfpm-common.c:127
 msgid "translator-credits"
@@ -495,7 +495,7 @@ msgstr "Батарея"
 
 #: common/xfpm-power-common.c:41
 msgid "Uninterruptible Power Supply"
-msgstr "Үзілмейтін эл. қорегінің көзі"
+msgstr "Үздіксіз қуат көзі"
 
 #: common/xfpm-power-common.c:43
 msgid "Line power"
@@ -556,7 +556,7 @@ msgstr "Литий-темір фосфатты"
 
 #: common/xfpm-power-common.c:87
 msgid "Lead acid"
-msgstr "Сілтілі-қышқылды"
+msgstr "Қорғасын-қышқылды"
 
 #: common/xfpm-power-common.c:89
 msgid "Nickel cadmium"
@@ -564,7 +564,7 @@ msgstr "Никель-кадмийлік"
 
 #: common/xfpm-power-common.c:91
 msgid "Nickel metal hydride"
-msgstr "Никель-металгибридті"
+msgstr "Никель-металлгидридті"
 
 #: common/xfpm-power-common.c:139
 msgid "Unknown time"
@@ -608,21 +608,21 @@ msgstr[1] "минут"
 msgid ""
 "<b>%s %s</b>\n"
 "Fully charged - %s remaining"
-msgstr "<b>%s %s</b>\nТолық зарядталған - %s қалды"
+msgstr "<b>%s %s</b>\nТолық зарядталған — %s қалды"
 
 #: common/xfpm-power-common.c:345
 #, c-format
 msgid ""
 "<b>%s %s</b>\n"
 "Fully charged"
-msgstr "<b>%s %s</b>\nТолығымен зарядталған"
+msgstr "<b>%s %s</b>\nТолық зарядталған"
 
 #: common/xfpm-power-common.c:354
 #, c-format
 msgid ""
 "<b>%s %s</b>\n"
 "%0.0f%% - %s until full"
-msgstr "<b>%s %s</b>\n%0.0f%% - %s толғанша дейін"
+msgstr "<b>%s %s</b>\n%0.0f%% — толық зарядталуына %s қалды"
 
 #: common/xfpm-power-common.c:362 common/xfpm-power-common.c:380
 #, c-format
@@ -636,28 +636,28 @@ msgstr "<b>%s %s</b>\n%0.0f%%"
 msgid ""
 "<b>%s %s</b>\n"
 "%0.0f%% - %s remaining"
-msgstr "<b>%s %s</b>\n%0.0f%% - %s қалды"
+msgstr "<b>%s %s</b>\n%0.0f%% — %s қалды"
 
 #: common/xfpm-power-common.c:387
 #, c-format
 msgid ""
 "<b>%s %s</b>\n"
 "Waiting to charge (%0.0f%%)"
-msgstr "<b>%s %s</b>\nЗарядталуды күту (%0.0f%%)"
+msgstr "<b>%s %s</b>\nЗарядталуды күтуде (%0.0f%%)"
 
 #: common/xfpm-power-common.c:393
 #, c-format
 msgid ""
 "<b>%s %s</b>\n"
 "Waiting to discharge (%0.0f%%)"
-msgstr "<b>%s %s</b>\nЗарядты беруді күту (%0.0f%%)"
+msgstr "<b>%s %s</b>\nЗарядтың жұмсалуын күтуде (%0.0f%%)"
 
 #: common/xfpm-power-common.c:399
 #, c-format
 msgid ""
 "<b>%s %s</b>\n"
 "is empty"
-msgstr "<b>%s %s</b>\nзаряды жоқ"
+msgstr "<b>%s %s</b>\nЗаряды таусылған"
 
 #: common/xfpm-power-common.c:404
 #, c-format
@@ -677,7 +677,7 @@ msgstr "<b>%s %s</b>\n%s"
 
 #: common/xfpm-power-common.c:415
 msgid "Not plugged in"
-msgstr "Эл. желісінде емес"
+msgstr "Электр желісіне қосылмаған"
 
 #. Desktop pc with no battery, just display the vendor and model,
 #. * which will probably just be Computer
@@ -696,7 +696,7 @@ msgstr "<b>%s %s</b>\nҚалып-күйі белгісіз"
 
 #: src/xfpm-power.c:287
 msgid "Do you want to put it to sleep anyway?"
-msgstr "Бәрібір ұйқы режиміне қою керек пе?"
+msgstr "Сонда да жүйені ұйқы режиміне ауыстыру керек пе?"
 
 #: src/xfpm-power.c:292
 #, c-format
@@ -704,14 +704,14 @@ msgid ""
 "These apps are currently preventing the system from going to sleep automatically:\n"
 "%s\n"
 "%s"
-msgstr "Бұл қолданбалар қазіргі уақытта жүйенің автоматты түрде ұйқы режиміне өтуіне кедергі жасап тұр:\n%s\n%s"
+msgstr "Мына қолданбалар жүйенің ұйқы режиміне автоматты түрде өтуіне кедергі келтіріп тұр:\n%s\n%s"
 
 #: src/xfpm-power.c:299
 #, c-format
 msgid ""
 "Presentation mode is currently preventing the system from going to sleep automatically.\n"
 "%s"
-msgstr "Презентация режимі қазіргі уақытта жүйенің автоматты түрде ұйқы режиміне өтуіне кедергі жасап тұр.\n%s"
+msgstr "Презентация режимі жүйенің ұйқы режиміне автоматты түрде өтуіне кедергі келтіріп тұр.\n%s"
 
 #: src/xfpm-power.c:304
 #, c-format
@@ -719,20 +719,20 @@ msgid ""
 "This fullscreened window is currently preventing the system from going to sleep automatically:\n"
 "%s\n"
 "%s"
-msgstr "Бұл толық экрандағы терезе қазіргі уақытта жүйенің автоматты түрде ұйқы режиміне өтуіне кедергі жасап тұр:\n%s\n%s"
+msgstr "Толық экрандағы мына терезе жүйенің ұйқы режиміне автоматты түрде өтуіне кедергі келтіріп тұр:\n%s\n%s"
 
 #: src/xfpm-power.c:310
 #, c-format
 msgid ""
 "An unknown reason is currently preventing the system from going to sleep automatically.\n"
 "%s"
-msgstr "Белгісіз себеп қазіргі уақытта жүйенің автоматты түрде ұйқы режиміне өтуіне кедергі жасап тұр.\n%s"
+msgstr "Жүйе белгісіз себеппен ұйқы режиміне автоматты түрде өте алмай тұр.\n%s"
 
 #: src/xfpm-power.c:343
 msgid ""
 "None of the screen lock tools ran successfully, the screen will not be locked.\n"
 "Do you still want to continue to suspend the system?"
-msgstr "Экранды блоктау қолданбалардың ешбірі жөнелтіле алмады, экран блокталмайтын болады.\nЖүйені ұйықтатуды жалғастыруды сонда да қалайсыз ба?"
+msgstr "Экранды құлыптау саймандарының ешқайсысы жұмыс істемеді. Экран құлыпталмайды.\nСонда да жүйені кідірту керек пе?"
 
 #: src/xfpm-power.c:544
 msgid "Hibernate the system"
@@ -740,15 +740,15 @@ msgstr "Жүйені гибернациялау"
 
 #: src/xfpm-power.c:556
 msgid "Suspend the system"
-msgstr "Жүйені ұйықтату"
+msgstr "Жүйені кідірту"
 
 #: src/xfpm-power.c:568
 msgid "Hybrid sleep the system"
-msgstr "Жүйені гибридті ұйықтату"
+msgstr "Жүйені гибридті ұйқы режиміне ауыстыру"
 
 #: src/xfpm-power.c:580
 msgid "Suspend then hibernate the system"
-msgstr "Жүйені ұйықтату, одан кейін гибернациялау"
+msgstr "Жүйені кідірту, содан кейін гибернациялау"
 
 #: src/xfpm-power.c:600
 msgid "Shutdown the system"
@@ -756,7 +756,7 @@ msgstr "Жүйені сөндіру"
 
 #: src/xfpm-power.c:613 src/xfpm-power.c:654
 msgid "System is running on low power. Save your work to avoid losing data"
-msgstr "Жүйе төмен зарядта жұмыс істеуде. Мәліметті жоғалтпау үшін жұмысыңызды сақтаңыз"
+msgstr "Батарея заряды аз қалды. Деректерді жоғалтпау үшін жұмысыңызды сақтаңыз"
 
 #: src/xfpm-power.c:698
 msgid "Cancel"
@@ -764,84 +764,84 @@ msgstr "Бас тарту"
 
 #: src/xfpm-power.c:819
 msgid "System is running on low power"
-msgstr "Жүйе төмен зарядта жұмыс істеуде"
+msgstr "Батарея заряды аз қалды"
 
 #: src/xfpm-power.c:834
 #, c-format
 msgid ""
 "Your %s charge level is low\n"
 "Estimated time left %s"
-msgstr "Сіздің %s зарядыңыз төмен\nШамалы қалған уақыты %s"
+msgstr "%s заряды аз қалды\nШамамен %s қалды"
 
 #: src/xfpm-power.c:1792 src/xfpm-power.c:1836 src/xfpm-power.c:1872
 #: src/xfpm-power.c:1906 src/xfpm-power.c:1940 src/xfpm-power.c:1973
 msgid "Permission denied"
-msgstr "Рұқсат етілмеген"
+msgstr "Рұқсат берілмеді"
 
 #: src/xfpm-power.c:1881
 msgid "Hibernate not supported"
-msgstr "Гибернацияға қолдау жоқ"
+msgstr "Гибернациялауға қолдау көрсетілмейді"
 
 #: src/xfpm-power.c:1915
 msgid "Suspend not supported"
-msgstr "Ұйықтатуға қолдау жоқ"
+msgstr "Кідіртуге қолдау көрсетілмейді"
 
 #: src/xfpm-power.c:1949
 msgid "Hybrid sleep not supported"
-msgstr "Гибридті ұйықтатуға қолдау жоқ"
+msgstr "Гибридті ұйқы режиміне қолдау көрсетілмейді"
 
 #: src/xfpm-power.c:1981
 msgid "Suspend then hibernate not supported"
-msgstr "Ұйықтату, одан кейін гибернациялауға қолдау жоқ"
+msgstr "Кідіртіп, содан кейін гибернациялауға қолдау көрсетілмейді"
 
 #: src/xfpm-backlight.c:132 panel-plugin/power-manager-button.c:735
 #, c-format
 msgid "Brightness: %.0f%%"
-msgstr "Жарықтылығы: %.0f%%"
+msgstr "Жарықтық: %.0f%%"
 
 #: src/xfpm-battery.c:95 src/xfpm-battery.c:147
 #, c-format
 msgid "Your %s is fully charged"
-msgstr "Сіздің %s толығымен зарядталды"
+msgstr "%s толық зарядталды"
 
 #: src/xfpm-battery.c:98 src/xfpm-battery.c:150
 #, c-format
 msgid "Your %s is charging"
-msgstr "Сіздің %s зарядталуда"
+msgstr "%s қуатталуда"
 
 #: src/xfpm-battery.c:108
 #, c-format
 msgid ""
 "%s (%i%%)\n"
 "%s until fully charged"
-msgstr "%s (%i%%)\n%s толық зарядталуға дейін"
+msgstr "%s (%i%%)\nТолық зарядталуына %s қалды"
 
 #: src/xfpm-battery.c:117 src/xfpm-battery.c:153
 #, c-format
 msgid "Your %s is discharging"
-msgstr "Сіздің %s өз зарядын беруде"
+msgstr "%s заряды жұмсалуда"
 
 #: src/xfpm-battery.c:119
 #, c-format
 msgid "System is running on %s power"
-msgstr "Жүйе %s қорегінен жұмыс істеуде"
+msgstr "Жүйе %s қуат көзінен жұмыс істеп тұр"
 
 #: src/xfpm-battery.c:129
 #, c-format
 msgid ""
 "%s (%i%%)\n"
 "Estimated time left is %s"
-msgstr "%s (%i%%)\nҚалған уақыты шамамен %s"
+msgstr "%s (%i%%)\nШамамен %s қалды"
 
 #: src/xfpm-battery.c:136 src/xfpm-battery.c:156
 #, c-format
 msgid "Your %s is empty"
-msgstr "Сіздің %s бос болып тұр"
+msgstr "%s заряды таусылды"
 
 #: src/xfpm-kbd-backlight.c:136
 #, c-format
 msgid "Keyboard Brightness: %.0f%%"
-msgstr "Пернетақта жарықтылығы: %.0f%%"
+msgstr "Пернетақта жарықтығы: %.0f%%"
 
 #: src/xfpm-main.c:87
 msgid "With policykit support\n"
@@ -853,7 +853,7 @@ msgstr "policykit қолдауы жоқ\n"
 
 #: src/xfpm-main.c:108
 msgid "Can suspend"
-msgstr "Ұйықтатуға болады"
+msgstr "Кідіртуге болады"
 
 #: src/xfpm-main.c:109
 msgid "Can hibernate"
@@ -861,23 +861,23 @@ msgstr "Гибернациялауға болады"
 
 #: src/xfpm-main.c:110
 msgid "Can hybrid sleep"
-msgstr "Гибридті ұйықтатуға болады"
+msgstr "Гибридті ұйқы режиміне ауыстыруға болады"
 
 #: src/xfpm-main.c:111
 msgid "Authorized to suspend"
-msgstr "Ұйықтатуға авторизацияланған"
+msgstr "Кідіртуге рұқсат берілген"
 
 #: src/xfpm-main.c:112
 msgid "Authorized to hibernate"
-msgstr "Гибернациялауға авторизацияланған"
+msgstr "Гибернациялауға рұқсат берілген"
 
 #: src/xfpm-main.c:113
 msgid "Authorized to hybrid sleep"
-msgstr "Гибридті ұйықтатуға авторизацияланған"
+msgstr "Гибридті ұйқы режиміне ауыстыруға рұқсат берілген"
 
 #: src/xfpm-main.c:114
 msgid "Authorized to shutdown"
-msgstr "Сөндіруге авторизацияланған"
+msgstr "Сөндіруге рұқсат берілген"
 
 #: src/xfpm-main.c:115
 msgid "Has battery"
@@ -889,7 +889,7 @@ msgstr "Жарықтық панелі бар"
 
 #: src/xfpm-main.c:117
 msgid "Has power button"
-msgstr "Қорек батырмасы бар"
+msgstr "Қуат батырмасы бар"
 
 #: src/xfpm-main.c:118
 msgid "Has hibernate button"
@@ -897,7 +897,7 @@ msgstr "Гибернация батырмасы бар"
 
 #: src/xfpm-main.c:119
 msgid "Has sleep button"
-msgstr "Ұйықтату батырмасы бар"
+msgstr "Ұйқы режимі батырмасы бар"
 
 #: src/xfpm-main.c:120
 msgid "Has battery button"
@@ -905,7 +905,7 @@ msgstr "Батарея батырмасы бар"
 
 #: src/xfpm-main.c:121
 msgid "Has LID"
-msgstr "LID бар"
+msgstr "Қақпағы бар"
 
 #: src/xfpm-main.c:242
 msgid "Daemonize"
@@ -917,102 +917,102 @@ msgstr "Барлық ақпаратты шығару"
 
 #: src/xfpm-main.c:245
 msgid "Restart the running instance of Xfce power manager"
-msgstr "Xfce power manager қосулы тұрған нұсқасын қайта қосу"
+msgstr "Іске қосулы Xfce қуат басқарушысын қайта іске қосу"
 
 #: src/xfpm-main.c:246
 msgid "Show the configuration dialog"
-msgstr "Баптау сұхбатын көрсету"
+msgstr "Баптау сұхбат терезесін көрсету"
 
 #: src/xfpm-main.c:247
 msgid "Quit any running xfce power manager"
-msgstr "Барлық қосулы xfce power manager көшірмелерін сөндіреді"
+msgstr "Xfce қуат басқарушысының барлық іске қосылған даналарының жұмысын аяқтау"
 
 #: src/xfpm-main.c:248
 msgid "Version information"
-msgstr "Нұсқа ақпараты"
+msgstr "Нұсқа туралы ақпарат"
 
 #: src/xfpm-main.c:265
 #, c-format
 msgid "Failed to parse arguments: %s\n"
-msgstr "Аргументтерді талдау қатесі: %s\n"
+msgstr "Аргументтерді талдау сәтсіз аяқталды: %s\n"
 
 #: src/xfpm-main.c:299
 msgid "Unable to get connection to the message bus session"
-msgstr "Хабарламалар шинасы қызметімен байланыс орнату сәтсіз"
+msgstr "Сеанстың хабарламалар шинасына қосылу мүмкін емес"
 
 #: src/xfpm-main.c:308 src/xfpm-main.c:360
 msgid "Xfce power manager is not running"
-msgstr "Xfce power manager қосулы тұрған жоқ"
+msgstr "Xfce қуат басқарушысы іске қосылмаған"
 
 #: src/xfpm-main.c:399
 msgid "Another power manager is already running"
-msgstr "Басқа power manager қосулы тұр"
+msgstr "Басқа қуат басқарушысы іске қосулы"
 
 #: src/xfpm-main.c:403
 msgid "Xfce power manager is already running"
-msgstr "Xfce power manager іске қосулы тұр"
+msgstr "Xfce қуат басқарушысы іске қосулы"
 
 #: src/xfpm-inhibit.c:382
 msgid "Invalid arguments"
-msgstr "Қате аргументтер"
+msgstr "Жарамсыз аргументтер"
 
 #: src/xfpm-inhibit.c:412
 msgid "Invalid cookie"
-msgstr "Қате cookie"
+msgstr "Жарамсыз cookie"
 
 #: src/xfpm-manager.c:312
 msgid ""
 "None of the screen lock tools ran successfully, the screen will not be "
 "locked."
-msgstr "Экранды блоктау қолданбалардың ешбірі жөнелтіле алмады, экран блокталмайтын болады."
+msgstr "Экранды құлыптау саймандарының ешқайсысы жұмыс істемеді. Экран құлыпталмайды."
 
 #: src/xfpm-manager.c:1086 src/xfpm-manager.c:1106
 msgid "No backlight device found"
-msgstr "Артқы жарығы бар құрылғы табылмады"
+msgstr "Артқы жарықты басқару құрылғысы табылмады"
 
 #: src/xfpm-manager.c:1089
 msgid "Cannot read the brightness level"
-msgstr "Жарықтылық деңгейін оқу мүмкін болмады"
+msgstr "Жарықтық деңгейін оқу мүмкін емес"
 
 #: src/xfpm-manager.c:1109
 msgid "The brightness must be between 0 and 100 percent"
-msgstr "Жарықтылық 0 және 100 пайыз арасында болуы тиіс"
+msgstr "Жарықтық 0 мен 100 пайыз аралығында болуы тиіс"
 
 #: src/xfpm-manager.c:1112
 msgid "Cannot set the brightness level"
-msgstr "Жарықтылық деңгейін орнату мүмкін емес"
+msgstr "Жарықтық деңгейін орнату мүмкін емес"
 
 #: src/xfce4-power-manager.desktop.in:4
 msgid "Power management for the Xfce desktop"
-msgstr "Xfce жұмыс үстел ортасы үшін эл. қорегін басқару"
+msgstr "Xfce жұмыс үстелінің қуатын басқару"
 
 #. SECURITY:
 #. - A normal active user on the local machine does not need permission
 #. to change the backlight brightness.
 #: src/org.xfce.power.policy.in.in:21
 msgid "Modify the laptop display brightness"
-msgstr "Ноутбук экранының жарықтылығын өзгерту"
+msgstr "Ноутбук дисплейінің жарықтығын өзгерту"
 
 #: src/org.xfce.power.policy.in.in:22
 msgid "Authentication is required to modify the laptop display brightness"
-msgstr "Ноутбук экранының жарықтылығын өзгерту үшін аутентификация керек"
+msgstr "Ноутбук дисплейінің жарықтығын өзгерту үшін аутентификация қажет"
 
 #. SECURITY:
 #. - A normal active user on the local machine does not need permission
 #. to suspend or hibernate their system.
 #: src/org.xfce.power.policy.in.in:36
 msgid "Suspend or hibernate the system"
-msgstr "Жүйені ұйықтату немесе гибернациялау"
+msgstr "Жүйені кідірту немесе гибернациялау"
 
 #: src/org.xfce.power.policy.in.in:37
 msgid ""
 "Authentication is required to place the system in suspend or hibernate mode"
-msgstr "Жүйені ұйықтату немесе гибернациялау үшін аутентификация керек"
+msgstr "Жүйені кідірту немесе гибернациялау үшін аутентификация қажет"
 
 #. Odds are this is a desktop without any batteries attached
 #: panel-plugin/power-manager-button.c:274
 msgid "Display battery levels for attached devices"
-msgstr "Жалғанған құрылғылар үшін батарея зарядтарын көрсету"
+msgstr "Қосылған құрылғылардың батарея зарядының деңгейін көрсету"
 
 #. Translators this is to display which app is inhibiting
 #. * power in the plugin menu. Example:
@@ -1020,19 +1020,19 @@ msgstr "Жалғанған құрылғылар үшін батарея заря
 #: panel-plugin/power-manager-button.c:1271
 #, c-format
 msgid "%s is currently inhibiting power management"
-msgstr "%s қазір эл. қоректі басқаруды болдырмай тұр"
+msgstr "%s қазір қуатты басқаруды уақытша тоқтатып тұр"
 
 #: panel-plugin/power-manager-button.c:1343
 msgid "_Clear inhibitors"
-msgstr "Тежегіштерді _тазарту"
+msgstr "Шектеулерді _тазарту"
 
 #: panel-plugin/power-manager-button.c:1347
 msgid "You can use this if applications fail to remove their inhibitors"
-msgstr "Егер қолданбалар өз тежегіштерін өшіре алмаса, бұны қолдануға болады"
+msgstr "Қолданбалар өздері қойған шектеулерді алып тастай алмаса, осы мүмкіндікті қолдануға болады"
 
 #: panel-plugin/power-manager-button.c:1457
 msgid "<b>Display brightness</b>"
-msgstr "<b>Экран жарықтылығы</b>"
+msgstr "<b>Дисплей жарықтығы</b>"
 
 #: panel-plugin/power-manager-button.c:1482
 msgid "Presentation _mode"
@@ -1044,7 +1044,7 @@ msgstr "Ба_птаулар..."
 
 #: panel-plugin/power-manager-dialog.c:177
 msgid "None"
-msgstr "Ешнәрсе"
+msgstr "Жоқ"
 
 #: panel-plugin/power-manager-dialog.c:177
 msgid "Percentage"
@@ -1052,15 +1052,15 @@ msgstr "Пайыз"
 
 #: panel-plugin/power-manager-dialog.c:177
 msgid "Remaining time"
-msgstr "Қалған уақыты"
+msgstr "Қалған уақыт"
 
 #: panel-plugin/power-manager-dialog.c:177
 msgid "Percentage and remaining time"
-msgstr "Пайызы және қалған уақыты"
+msgstr "Пайыз және қалған уақыт"
 
 #: panel-plugin/power-manager-dialog.c:183
 msgid "Power Manager Plugin Settings"
-msgstr "Эл. қорегін басқарушысы плагині баптаулары"
+msgstr "Қуат басқарушысы плагинінің баптаулары"
 
 #. show-panel-label setting
 #: panel-plugin/power-manager-dialog.c:207
@@ -1069,32 +1069,32 @@ msgstr "Жазуды көрсету:"
 
 #: panel-plugin/power-manager-dialog.c:240
 msgid "Show 'Presentation mode' indicator:"
-msgstr "\"Презентация режимі\" индикаторын көрсету:"
+msgstr "«Презентация режимі» индикаторын көрсету:"
 
 #: panel-plugin/power-manager-plugin.desktop.in:4
 msgid "Power Manager Plugin"
-msgstr "Эл. қорегін басқарушысы плагині"
+msgstr "Қуат басқарушысы плагині"
 
 #: panel-plugin/power-manager-plugin.desktop.in:5
 msgid ""
 "Display the battery levels of your devices and control the brightness of "
 "your display"
-msgstr "Құрылғыларыңыздың батарея заряды шамасын көрсетеді және экран жарықтылығын басқарады"
+msgstr "Құрылғылардың батарея зарядының деңгейін көрсету және дисплей жарықтығын басқару"
 
 #: data/appdata/org.xfce.PowerManager.appdata.xml.in:7
 msgid "Xfce power manager"
-msgstr "Xfce эл. қорегін басқарушысы"
+msgstr "Xfce қуат басқарушысы"
 
 #: data/appdata/org.xfce.PowerManager.appdata.xml.in:8
 msgid "Manage and reduce power consumption of computer and devices"
-msgstr "Компьютер және құрылғылардың эл. қорегін тұтынуын басқару және азайту"
+msgstr "Компьютер мен құрылғылардың қуат тұтынуын басқару және азайту"
 
 #: data/appdata/org.xfce.PowerManager.appdata.xml.in:11
 msgid ""
 "Xfce power manager manages the power sources on the computer and the devices"
 " that can be controlled to reduce their power consumption (such as LCD "
 "brightness level, monitor sleep, CPU frequency scaling)."
-msgstr "Xfce эл. қорегін басқарушысы компьютердің эл. қорек көздерін және қоректі тұтынуды баптауға болатын құрылғыларды (LCD экран жарықтылығы, мониторды ұйықтату, процессор жиілігін өзгерту сияқты) басқарады."
+msgstr "Xfce қуат басқарушысы компьютердің қуат көздері мен құрылғыларын басқарады. Қуат тұтынуды азайту үшін ол LCD экранының жарықтығын реттей алады, мониторды ұйқы режиміне ауыстырады және процессор жиілігін өзгертеді."
 
 #: data/appdata/org.xfce.PowerManager.appdata.xml.in:16
 msgid ""
@@ -1104,15 +1104,15 @@ msgid ""
 "interface which allows applications to prevent automatic sleep actions via "
 "the power manager; as an example, the operating system’s package manager "
 "should make use of this interface while it is performing update operations."
-msgstr "Сонымен қатар, Xfce эл. қорегін басқарушысы басқа қолданбаларға ағымдағы эл. қорек деңгейі туралы ақпаратты ұсынуға арналған freedesktop-үйлесімді DBus интерфейстерін қамтамасыз етеді. Оның көмегімен қолданбалар өздерінің қоректі тұтыну деңгейлерін баптап, ұйықтатуға жол бермеу мүмкіндігін пайдалана алады. Мысалы, жүйені жаңартатын дестелер басқарушысы өз жұмысын сәтті аяқтау үшін оны қолдана алады."
+msgstr "Xfce қуат басқарушысы freedesktop стандартына сай DBus интерфейстері арқылы басқа қолданбаларға ағымдағы заряд деңгейін хабарлайды. Осы ақпаратқа сүйеніп, қолданбалар қуат тұтынуын реттей алады. Сондай-ақ арнайы интерфейс арқылы қолданбалар жүйенің ұйқы режиміне автоматты түрде өтуін уақытша тоқтата алады. Мысалы, операциялық жүйенің дестелер басқарушысы жаңарту кезінде осы интерфейсті қолдануы керек."
 
 #: data/appdata/org.xfce.PowerManager.appdata.xml.in:23
 msgid ""
 "Xfce power manager also provides a plugin for the Xfce and LXDE panels to "
 "control LCD brightness levels and to monitor battery and device charge "
 "levels."
-msgstr "Xfce эл. қорегін басқарушысы LCD экраны жарықтылығын басқару және батарея/құрылғылар заряд шамасын бақылау мүмкіндігін беретін Xfce және LXDE панельдері үшін плагинді ұсынады."
+msgstr "Xfce қуат басқарушысы Xfce және LXDE панельдеріне арналған плагин де ұсынады. Ол LCD экранының жарықтығын реттеуге және батарея мен құрылғылардың заряд деңгейін бақылауға мүмкіндік береді."
 
 #: data/appdata/org.xfce.PowerManager.appdata.xml.in:34
 msgid "Screenshot of the Xfce Power Manager User Interface"
-msgstr "Xfce эл. қорегін басқарушысы пайдаланушы интерфейсінің скриншоты"
+msgstr "Xfce қуат басқарушысы интерфейсінің скриншоты"
