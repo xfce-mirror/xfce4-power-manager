@@ -41,6 +41,14 @@
 #include <gdk/gdkx.h>
 #endif
 
+#ifdef ENABLE_WAYLAND
+#include <gdk/gdkwayland.h>
+#include <libxfce4ui/libxfce4ui.h>
+
+/* the portal needs an installed desktop file to identify the app */
+#define XFPM_PORTAL_APP_ID "xfce4-power-manager-settings"
+#endif
+
 static void
 xfpm_button_finalize (GObject *object);
 
@@ -53,12 +61,36 @@ static struct
 } xfpm_key_map[N_XFPM_BUTTON_KEYS] = { { 0, 0 } };
 #endif
 
+#ifdef ENABLE_WAYLAND
+static const struct
+{
+  const gchar *name;
+  XfpmButtonKey key;
+  guint16 mask;
+  gboolean brightness;
+} xfpm_portal_keys[] = {
+  { "XF86PowerOff", BUTTON_POWER_OFF, POWER_KEY, FALSE },
+  { "XF86Hibernate", BUTTON_HIBERNATE, HIBERNATE_KEY, FALSE },
+  { "XF86Suspend", BUTTON_HIBERNATE, HIBERNATE_KEY, FALSE },
+  { "XF86Sleep", BUTTON_SLEEP, SLEEP_KEY, FALSE },
+  { "XF86MonBrightnessUp", BUTTON_MON_BRIGHTNESS_UP, BRIGHTNESS_KEY_UP, TRUE },
+  { "XF86MonBrightnessDown", BUTTON_MON_BRIGHTNESS_DOWN, BRIGHTNESS_KEY_DOWN, TRUE },
+  { "XF86Battery", BUTTON_BATTERY, BATTERY_KEY, FALSE },
+  { "XF86KbdBrightnessUp", BUTTON_KBD_BRIGHTNESS_UP, KBD_BRIGHTNESS_KEY_UP, FALSE },
+  { "XF86KbdBrightnessDown", BUTTON_KBD_BRIGHTNESS_DOWN, KBD_BRIGHTNESS_KEY_DOWN, FALSE },
+  { "XF86KbdLightOnOff", BUTTON_KBD_BRIGHTNESS_CYCLE, KBD_BRIGHTNESS_CYCLE, FALSE },
+};
+#endif
+
 struct XfpmButtonPrivate
 {
   GdkScreen *screen;
   GdkWindow *window;
 #ifdef ENABLE_X11
   Display *xdisplay;
+#endif
+#ifdef ENABLE_WAYLAND
+  XfceShortcutsPortal *portal;
 #endif
   GdkDisplay *gdisplay;
   gboolean handle_brightness_keys;
@@ -357,6 +389,73 @@ xfpm_button_setup (XfpmButton *button)
 
 #endif /* ENABLE_X11 */
 
+#ifdef ENABLE_WAYLAND
+static void
+xfpm_button_portal_activated (XfceShortcutsPortal *portal,
+                              const gchar *id,
+                              XfpmButton *button)
+{
+  for (guint i = 0; i < G_N_ELEMENTS (xfpm_portal_keys); i++)
+  {
+    if (g_strcmp0 (xfpm_portal_keys[i].name, id) == 0)
+    {
+      XFPM_DEBUG_ENUM (xfpm_portal_keys[i].key, XFPM_TYPE_BUTTON_KEY, "Key press");
+      g_signal_emit (G_OBJECT (button), signals[BUTTON_PRESSED], 0, xfpm_portal_keys[i].key);
+    }
+  }
+}
+
+static void
+xfpm_button_portal_error (XfceShortcutsPortal *portal,
+                          const GError *error,
+                          XfpmButton *button)
+{
+  g_warning ("Power and brightness keys are not available: %s", error->message);
+  button->priv->mapped_buttons = 0;
+}
+
+static gboolean
+xfpm_button_portal_has_key (GdkKeymap *keymap,
+                            const gchar *name)
+{
+  GdkKeymapKey *keys = NULL;
+  gint n_keys = 0;
+  gboolean found = gdk_keymap_get_entries_for_keyval (keymap, gdk_keyval_from_name (name), &keys, &n_keys);
+
+  g_free (keys);
+  return found;
+}
+
+static void
+xfpm_button_update_portal (XfpmButton *button)
+{
+  GdkKeymap *keymap = gdk_keymap_get_for_display (gdk_display_get_default ());
+  const gchar *names[G_N_ELEMENTS (xfpm_portal_keys) + 1];
+  guint n_names = 0;
+
+  /* like on X11, only the keys present in the keymap count as mapped */
+  button->priv->mapped_buttons = 0;
+  for (guint i = 0; i < G_N_ELEMENTS (xfpm_portal_keys); i++)
+  {
+    if (xfpm_portal_keys[i].brightness && !button->priv->handle_brightness_keys)
+      XFPM_DEBUG ("Not registering %s: brightness keys are not handled", xfpm_portal_keys[i].name);
+    else if (!xfpm_button_portal_has_key (keymap, xfpm_portal_keys[i].name))
+      XFPM_DEBUG ("Not registering %s: not in the keymap", xfpm_portal_keys[i].name);
+    else
+    {
+      XFPM_DEBUG ("Registering %s", xfpm_portal_keys[i].name);
+      names[n_names++] = xfpm_portal_keys[i].name;
+      button->priv->mapped_buttons |= xfpm_portal_keys[i].mask;
+    }
+  }
+  names[n_names] = NULL;
+  XFPM_DEBUG ("Registering %u keys with the global shortcuts portal", n_names);
+
+  /* each key is both the shortcut ID and its preferred trigger */
+  xfce_shortcuts_portal_set_shortcuts (button->priv->portal, names, names);
+}
+#endif
+
 static void
 xfpm_button_class_init (XfpmButtonClass *klass)
 {
@@ -391,11 +490,23 @@ xfpm_button_init (XfpmButton *button)
   if (GDK_IS_X11_DISPLAY (gdk_display_get_default ()))
     xfpm_button_setup (button);
 #endif
+#ifdef ENABLE_WAYLAND
+  if (GDK_IS_WAYLAND_DISPLAY (gdk_display_get_default ()))
+  {
+    button->priv->portal = xfce_shortcuts_portal_new (XFPM_PORTAL_APP_ID);
+    g_signal_connect (button->priv->portal, "activated", G_CALLBACK (xfpm_button_portal_activated), button);
+    g_signal_connect (button->priv->portal, "error", G_CALLBACK (xfpm_button_portal_error), button);
+    xfpm_button_update_portal (button);
+  }
+#endif
 }
 
 static void
 xfpm_button_finalize (GObject *object)
 {
+#ifdef ENABLE_WAYLAND
+  g_clear_object (&XFPM_BUTTON (object)->priv->portal);
+#endif
   G_OBJECT_CLASS (xfpm_button_parent_class)->finalize (object);
 }
 
@@ -461,6 +572,10 @@ xfpm_button_set_handle_brightness_keys (XfpmButton *button,
         }
       }
     }
+#endif
+#ifdef ENABLE_WAYLAND
+    if (button->priv->portal != NULL)
+      xfpm_button_update_portal (button);
 #endif
   }
 }

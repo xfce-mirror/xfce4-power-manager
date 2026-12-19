@@ -777,6 +777,10 @@ xfpm_settings_general (XfconfChannel *channel,
     gtk_widget_hide (GTK_WIDGET (gtk_builder_get_object (xml, "button-battery-label")));
   }
 
+  /* the frame only holds the rows above */
+  if (!has_power_button && !has_sleep_button && !has_hibernate_button && !has_battery_button)
+    gtk_widget_hide (GTK_WIDGET (gtk_builder_get_object (xml, "buttons-frame")));
+
   /*
    * Brightness
    */
@@ -1670,9 +1674,7 @@ xfpm_settings_dialog_new (XfconfChannel *channel,
 
   if (!WINDOWING_IS_X11 ())
   {
-    GtkWidget *widget = GTK_WIDGET (gtk_builder_get_object (xml, "buttons-frame"));
-    gtk_widget_hide (widget);
-    widget = GTK_WIDGET (gtk_builder_get_object (xml, "dpms-sleep-label"));
+    GtkWidget *widget = GTK_WIDGET (gtk_builder_get_object (xml, "dpms-sleep-label"));
     gtk_widget_hide (widget);
     widget = GTK_WIDGET (gtk_builder_get_object (xml, "dpms-sleep-box"));
     gtk_widget_hide (widget);
