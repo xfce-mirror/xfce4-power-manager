@@ -1,0 +1,1118 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR Xfce
+# This file is distributed under the same license as the xfce4-power-manager.master package.
+# 
+# Translators:
+# Robin van der Vliet <info@robinvandervliet.com>, 2016
+msgid ""
+msgstr ""
+"Project-Id-Version: Xfce4-power-manager\n"
+"Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
+"POT-Creation-Date: 2026-11-24 00:55+0100\n"
+"PO-Revision-Date: 2013-07-02 20:42+0000\n"
+"Last-Translator: Robin van der Vliet <info@robinvandervliet.com>, 2016\n"
+"Language-Team: Esperanto (http://app.transifex.com/xfce/xfce4-power-manager/language/eo/)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: eo\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: data/interfaces/xfpm-settings.ui:101 settings/xfpm-settings.c:188
+#: settings/xfpm-settings.c:205
+msgid "Never"
+msgstr "Neniam"
+
+#: data/interfaces/xfpm-settings.ui:105
+msgid "When the screensaver is activated"
+msgstr "Kiam la ekrankurteno aktiviĝas"
+
+#: data/interfaces/xfpm-settings.ui:109
+msgid "When the screensaver is deactivated"
+msgstr "Kiam la ekrankurteno malaktiviĝas"
+
+#: data/interfaces/xfpm-settings.ui:120 data/interfaces/xfpm-settings.ui:131
+#: data/interfaces/xfpm-settings.ui:142 data/interfaces/xfpm-settings.ui:153
+#: data/interfaces/xfpm-settings.ui:164 data/interfaces/xfpm-settings.ui:175
+#: data/interfaces/xfpm-settings.ui:186 data/interfaces/xfpm-settings.ui:197
+#: data/interfaces/xfpm-settings.ui:208 data/interfaces/xfpm-settings.ui:219
+msgid "Nothing"
+msgstr "Nenio"
+
+#: data/interfaces/xfpm-settings.ui:253
+#: settings/xfce4-power-manager-settings.desktop.in:4
+#: settings/xfce4-power-manager-settings.desktop.in:5 src/xfpm-power.c:265
+#: src/xfpm-power.c:617 src/xfpm-power.c:657 src/xfpm-power.c:819
+#: src/xfpm-power.c:838 src/xfpm-battery.c:177
+#: src/xfce4-power-manager.desktop.in:3
+msgid "Power Manager"
+msgstr "Energiadministrilo"
+
+#: data/interfaces/xfpm-settings.ui:268
+#: panel-plugin/power-manager-dialog.c:186
+msgid "_Help"
+msgstr "_Helpo"
+
+#: data/interfaces/xfpm-settings.ui:284
+msgid "_Screensaver Management"
+msgstr "Administrado de _ekrankurteno"
+
+#: data/interfaces/xfpm-settings.ui:300
+#: panel-plugin/power-manager-dialog.c:187
+msgid "_Close"
+msgstr "_Fermi"
+
+#: data/interfaces/xfpm-settings.ui:362
+msgid "When power button is pressed:"
+msgstr "Kiam la ŝaltbutono estas premita:"
+
+#: data/interfaces/xfpm-settings.ui:374
+msgid "When sleep button is pressed:"
+msgstr "Kiam la dormeta butono estas premita:"
+
+#: data/interfaces/xfpm-settings.ui:386
+msgid "When hibernate button is pressed:"
+msgstr "Kiam la pasivumiga butono estas premita:"
+
+#: data/interfaces/xfpm-settings.ui:398
+msgid "When battery button is pressed:"
+msgstr "Kiam la bateria butono estas premita:"
+
+#: data/interfaces/xfpm-settings.ui:487
+msgid "<b>Buttons</b>"
+msgstr "<b>Butonoj</b>"
+
+#: data/interfaces/xfpm-settings.ui:521
+msgid "Status notifications"
+msgstr "Statosciigoj"
+
+#: data/interfaces/xfpm-settings.ui:559
+msgid "Brightness notifications"
+msgstr "Sciigoj pri brileco"
+
+#: data/interfaces/xfpm-settings.ui:595
+msgid "<b>Appearance</b>"
+msgstr "<b>Aspekto</b>"
+
+#: data/interfaces/xfpm-settings.ui:625
+msgid ""
+"This is the mechanism by which applications send inhibit requests to "
+"xfce4-power-manager, such as when you're watching a video in a web browser. "
+"These applications may fail to send an un-inhibit request afterward, so you "
+"may want to disable this if you encounter recurring issues."
+msgstr "Per tiu ĉi mekanismo aplikaĵoj sendas al xfce4-power-manager petojn pri malebligo, ekzemple kiam vi spektas videon en retumilo. Tiuj aplikaĵoj eble poste ne sendas peton pri reebligo, do vi eble volos malŝalti tion, se vi renkontas ripetiĝantajn problemojn."
+
+#: data/interfaces/xfpm-settings.ui:630
+msgid "Inhibition via D-Bus"
+msgstr "Malebligo per D-Bus"
+
+#: data/interfaces/xfpm-settings.ui:667
+msgid "Inhibit when a window is fullscreened"
+msgstr "Malebligi kiam fenestro estas plenekrana"
+
+#: data/interfaces/xfpm-settings.ui:704
+msgid "Presentation mode"
+msgstr "Prezenta reĝimo"
+
+#: data/interfaces/xfpm-settings.ui:742
+msgid "Disable desktop notifications"
+msgstr "Malebligi labortablajn sciigojn"
+
+#: data/interfaces/xfpm-settings.ui:777
+msgid "<b>Inhibition</b>"
+msgstr "<b>Malebligo</b>"
+
+#: data/interfaces/xfpm-settings.ui:797
+msgid "General"
+msgstr "Ĝenerala"
+
+#: data/interfaces/xfpm-settings.ui:842 data/interfaces/xfpm-settings.ui:1106
+msgid "When inactive for"
+msgstr "Post neaktiveco de"
+
+#: data/interfaces/xfpm-settings.ui:914 data/interfaces/xfpm-settings.ui:1178
+msgid "System sleep mode:"
+msgstr "Sistema dormeta reĝimo:"
+
+#: data/interfaces/xfpm-settings.ui:926 data/interfaces/xfpm-settings.ui:1190
+msgid "<b>System power saving</b>"
+msgstr "<b>Sistema energiŝparado</b>"
+
+#: data/interfaces/xfpm-settings.ui:941 data/interfaces/xfpm-settings.ui:1091
+msgid "<b>Laptop Lid</b>"
+msgstr "<b>Tekokomputila kovrilo</b>"
+
+#: data/interfaces/xfpm-settings.ui:956 data/interfaces/xfpm-settings.ui:1046
+msgid "When laptop lid is closed:"
+msgstr "Kiam tekokomputila kovrilo fermiĝas:"
+
+#: data/interfaces/xfpm-settings.ui:983 data/interfaces/xfpm-settings.ui:1073
+msgid "Execute action if an external display is connected"
+msgstr "Plenumi la agon se ekstera ekrano estas konektita"
+
+#: data/interfaces/xfpm-settings.ui:1000 data/interfaces/xfpm-settings.ui:1204
+msgid "<b>Power profile</b>"
+msgstr "<b>Energia profilo</b>"
+
+#: data/interfaces/xfpm-settings.ui:1032 data/interfaces/xfpm-settings.ui:1768
+msgid "On battery"
+msgstr "Per baterio"
+
+#: data/interfaces/xfpm-settings.ui:1236 data/interfaces/xfpm-settings.ui:2021
+#: common/xfpm-power-common.c:415
+msgid "Plugged in"
+msgstr "Konektita al kurento"
+
+#: data/interfaces/xfpm-settings.ui:1272
+msgid "Critical battery power level:"
+msgstr "Kritika nivelo de bateria ŝargo:"
+
+#: data/interfaces/xfpm-settings.ui:1302 settings/xfpm-settings.c:227
+msgid "%"
+msgstr "%"
+
+#: data/interfaces/xfpm-settings.ui:1339
+msgid "On critical battery power:"
+msgstr "Ĉe kritika bateria ŝargo:"
+
+#: data/interfaces/xfpm-settings.ui:1378
+msgid "<b>Critical power</b>"
+msgstr "<b>Kritika energinivelo</b>"
+
+#: data/interfaces/xfpm-settings.ui:1407
+msgid "Lock screen when system is going to sleep"
+msgstr "Ŝlosi la ekranon kiam la sistemo ekdormetas"
+
+#: data/interfaces/xfpm-settings.ui:1426
+msgid "<b>Security</b>"
+msgstr "<b>Sekureco</b>"
+
+#: data/interfaces/xfpm-settings.ui:1446
+msgid "System"
+msgstr "Sistemo"
+
+#: data/interfaces/xfpm-settings.ui:1485
+msgid "<b>Display power management</b>"
+msgstr "<b>Energiadministrado de ekrano</b>"
+
+#: data/interfaces/xfpm-settings.ui:1498
+msgid ""
+"Let the power manager handle display power management (DPMS) instead of the "
+"display server"
+msgstr "Lasi la energiadministrilon trakti la energiadministradon de la ekrano (DPMS) anstataŭ la ekrana servilo"
+
+#: data/interfaces/xfpm-settings.ui:1573 data/interfaces/xfpm-settings.ui:1782
+msgid "Put to sleep after"
+msgstr "Dormetigi post"
+
+#: data/interfaces/xfpm-settings.ui:1586 data/interfaces/xfpm-settings.ui:1795
+msgid "Switch off after"
+msgstr "Malŝalti post"
+
+#: data/interfaces/xfpm-settings.ui:1643 data/interfaces/xfpm-settings.ui:1824
+msgid "On inactivity reduce to"
+msgstr "Dum neaktiveco redukti al"
+
+#: data/interfaces/xfpm-settings.ui:1656 data/interfaces/xfpm-settings.ui:1837
+msgid "Reduce after"
+msgstr "Redukti post"
+
+#: data/interfaces/xfpm-settings.ui:1755 data/interfaces/xfpm-settings.ui:1808
+msgid "<b>Brightness reduction</b>"
+msgstr "<b>Redukto de brileco</b>"
+
+#: data/interfaces/xfpm-settings.ui:2043
+msgid "<b>Manual brightness control</b>"
+msgstr "<b>Permana regado de brileco</b>"
+
+#: data/interfaces/xfpm-settings.ui:2057
+msgid "Handle display brightness _keys"
+msgstr "Trakti la _klavojn por ekrana brileco"
+
+#: data/interfaces/xfpm-settings.ui:2086
+msgid "Brightness step count:"
+msgstr "Nombro de brilecaj paŝoj:"
+
+#: data/interfaces/xfpm-settings.ui:2117
+msgid "Exponential"
+msgstr "Eksponenta"
+
+#: data/interfaces/xfpm-settings.ui:2150
+msgid "Display"
+msgstr "Ekrano"
+
+#: settings/xfpm-settings.c:191 settings/xfpm-settings.c:215
+#: settings/xfpm-settings.c:217
+msgid "One minute"
+msgstr "1 minuto"
+
+#: settings/xfpm-settings.c:193 settings/xfpm-settings.c:219
+#: settings/xfpm-settings.c:221
+msgid "minutes"
+msgstr "minutoj"
+
+#: settings/xfpm-settings.c:212 settings/xfpm-settings.c:217
+#: settings/xfpm-settings.c:221
+msgid "seconds"
+msgstr "sekundoj"
+
+#: settings/xfpm-settings.c:400 settings/xfpm-settings.c:516
+#: settings/xfpm-settings.c:671 src/xfpm-power.c:672
+msgid "Suspend"
+msgstr "Haltetigi"
+
+#: settings/xfpm-settings.c:406 settings/xfpm-settings.c:522
+#: settings/xfpm-settings.c:677 src/xfpm-power.c:667
+msgid "Hibernate"
+msgstr "Pasivumigi"
+
+#: settings/xfpm-settings.c:412 settings/xfpm-settings.c:534
+#: settings/xfpm-settings.c:689 src/xfpm-power.c:682
+msgid "Suspend then Hibernate"
+msgstr "Haltetigi kaj poste pasivumigi"
+
+#: settings/xfpm-settings.c:418 settings/xfpm-settings.c:528
+#: settings/xfpm-settings.c:683 src/xfpm-power.c:677
+msgid "Hybrid Sleep"
+msgstr "Hibrida dormeto"
+
+#: settings/xfpm-settings.c:424 settings/xfpm-settings.c:538
+#: settings/xfpm-settings.c:695 src/xfpm-power.c:695
+msgid "Shutdown"
+msgstr "Malŝalti"
+
+#: settings/xfpm-settings.c:449
+msgid "No sleep mode supported"
+msgstr "Neniu dormeta reĝimo estas subtenata"
+
+#: settings/xfpm-settings.c:454
+msgid "No sleep mode permitted"
+msgstr "Neniu dormeta reĝimo estas permesata"
+
+#: settings/xfpm-settings.c:505 settings/xfpm-settings.c:666
+msgid "Do nothing"
+msgstr "Fari nenion"
+
+#: settings/xfpm-settings.c:508
+msgid "Switch off display"
+msgstr "Malŝalti la ekranon"
+
+#: settings/xfpm-settings.c:511
+msgid "Lock screen"
+msgstr "Ŝlosi la ekranon"
+
+#: settings/xfpm-settings.c:699
+msgid "Ask"
+msgstr "Demandi"
+
+#: settings/xfpm-settings.c:791
+msgid "Number of brightness steps available using keys"
+msgstr "Nombro de brilecaj paŝoj haveblaj per klavoj"
+
+#: settings/xfpm-settings.c:866
+msgid "When all the power sources of the computer reach this charge level"
+msgstr "Kiam ĉiuj kurentfontoj de la komputilo atingas tiun ĉi ŝargonivelon"
+
+#: settings/xfpm-settings.c:880
+msgid "Notify"
+msgstr "Sciigi"
+
+#: settings/xfpm-settings.c:893
+#, c-format
+msgid ""
+"Make sure you set a sufficiently high value here, otherwise the system will "
+"trigger its own action before xfce4-power-manager, without being able to "
+"prevent it or know exactly when it will do so. The action triggered by the "
+"system in this case will be: %s."
+msgstr "Certigu, ke vi agordas sufiĉe altan valoron ĉi tie, alie la sistemo ekigos sian propran agon antaŭ ol xfce4-power-manager, kiu ne povos malhelpi ĝin nek scii precize kiam ĝi okazos. La ago, kiun la sistemo ekigos tiukaze, estos: %s."
+
+#: settings/xfpm-settings.c:911
+msgid "Hibernate and suspend operations not supported"
+msgstr "Pasivumigo kaj haltetigo ne estas subtenataj"
+
+#: settings/xfpm-settings.c:916
+msgid "Hibernate and suspend operations not permitted"
+msgstr "Pasivumigo kaj haltetigo ne estas permesataj"
+
+#: settings/xfpm-settings.c:1109
+msgid "Device"
+msgstr "Aparato"
+
+#: settings/xfpm-settings.c:1132
+msgid "Type"
+msgstr "Tipo"
+
+#: settings/xfpm-settings.c:1137
+msgid "PowerSupply"
+msgstr "Kurentprovizo"
+
+#: settings/xfpm-settings.c:1138 src/xfpm-main.c:63
+msgid "True"
+msgstr "Vera"
+
+#: settings/xfpm-settings.c:1138 src/xfpm-main.c:63
+msgid "False"
+msgstr "Malvera"
+
+#: settings/xfpm-settings.c:1145
+msgid "Model"
+msgstr "Modelo"
+
+#: settings/xfpm-settings.c:1148
+msgid "Technology"
+msgstr "Teknologio"
+
+#: settings/xfpm-settings.c:1155
+msgid "Current charge"
+msgstr "Nuna ŝargo"
+
+#. TRANSLATORS: Unit here is Watt hour
+#: settings/xfpm-settings.c:1163 settings/xfpm-settings.c:1175
+#: settings/xfpm-settings.c:1187
+msgid "Wh"
+msgstr "Wh"
+
+#: settings/xfpm-settings.c:1165
+msgid "Fully charged (design)"
+msgstr "Plena ŝargo (projekta)"
+
+#: settings/xfpm-settings.c:1178
+msgid "Fully charged"
+msgstr "Plene ŝargita"
+
+#: settings/xfpm-settings.c:1189
+msgid "Energy empty"
+msgstr "Energio kiam malplena"
+
+#. TRANSLATORS: Unit here is Watt
+#: settings/xfpm-settings.c:1197
+msgid "W"
+msgstr "W"
+
+#: settings/xfpm-settings.c:1199
+msgid "Energy rate"
+msgstr "Energia rapido"
+
+#. TRANSLATORS: Unit here is Volt
+#: settings/xfpm-settings.c:1207
+msgid "V"
+msgstr "V"
+
+#: settings/xfpm-settings.c:1209
+msgid "Voltage"
+msgstr "Tensio"
+
+#: settings/xfpm-settings.c:1216
+msgid "Vendor"
+msgstr "Vendisto"
+
+#: settings/xfpm-settings.c:1221
+msgid "Serial"
+msgstr "Seria numero"
+
+#: settings/xfpm-settings.c:1510
+msgid "Check your power manager installation"
+msgstr "Kontrolu vian instalon de la energiadministrilo"
+
+#: settings/xfpm-settings.c:1587
+msgid "Devices"
+msgstr "Aparatoj"
+
+#: settings/xfpm-settings-app.c:84
+msgid "Settings manager socket"
+msgstr "Agordo-administrila konekt-interfaco"
+
+#: settings/xfpm-settings-app.c:84
+msgid "SOCKET ID"
+msgstr "ID de konekt-interfaco"
+
+#: settings/xfpm-settings-app.c:85
+msgid "Display a specific device by UpDevice object path"
+msgstr "Montri specifan aparaton laŭ la objekta vojo de UpDevice"
+
+#: settings/xfpm-settings-app.c:85
+msgid "UpDevice object path"
+msgstr "Objekta vojo de UpDevice"
+
+#: settings/xfpm-settings-app.c:86 src/xfpm-main.c:243
+msgid "Enable debugging"
+msgstr "Ebligi sencimigon"
+
+#: settings/xfpm-settings-app.c:87
+msgid "Display version information"
+msgstr "Montri informojn pri versio"
+
+#: settings/xfpm-settings-app.c:88
+msgid "Cause xfce4-power-manager-settings to quit"
+msgstr "Ĉesigi xfce4-power-manager-settings"
+
+#: settings/xfpm-settings-app.c:140 settings/xfpm-settings-app.c:183
+#: settings/xfpm-settings-app.c:263 settings/xfpm-settings-app.c:278
+#: settings/xfpm-settings-app.c:306 src/xfpm-main.c:399
+msgid "Xfce Power Manager"
+msgstr "Energiadministrilo de Xfce"
+
+#: settings/xfpm-settings-app.c:141 settings/xfpm-settings-app.c:184
+#: settings/xfpm-settings-app.c:279 settings/xfpm-settings-app.c:307
+msgid "Failed to connect to power manager"
+msgstr "Ne sukcesis konekti al la energiadministrilo"
+
+#: settings/xfpm-settings-app.c:264
+msgid "Failed to load power manager configuration"
+msgstr "Ne sukcesis ŝargi la agordojn de la energiadministrilo"
+
+#: settings/xfpm-settings-app.c:295
+msgid "Xfce4 Power Manager is not running, do you want to launch it now?"
+msgstr "La energiadministrilo de Xfce4 ne estas rulanta, ĉu vi volas lanĉi ĝin nun?"
+
+#: settings/xfpm-settings-app.c:393
+#, c-format
+msgid "This is %s version %s, running on Xfce %s.\n"
+msgstr "Tio estas %s versio %s, rulanta sur Xfce %s.\n"
+
+#: settings/xfpm-settings-app.c:395
+#, c-format
+msgid "Built with GTK+ %d.%d.%d, linked with GTK+ %d.%d.%d."
+msgstr "Konstruita kun GTK+ %d.%d.%d, ligita kun GTK+ %d.%d.%d."
+
+#: settings/xfce4-power-manager-settings.desktop.in:6
+msgid "Settings for the Xfce Power Manager"
+msgstr "Agordoj por la energiadministrilo de Xfce"
+
+#: settings/xfce4-power-manager-settings.desktop.in:12
+msgid ""
+"settings;preferences;buttons;sleep;hibernate;battery;suspend;shutdown;brightness;laptop"
+" lid;lock screen;plugged in;saving;critical;"
+msgstr "agordoj;preferoj;butonoj;dormeto;pasivumigo;baterio;haltetigo;malŝalto;brileco;tekokomputila kovrilo;ŝlosi ekranon;konektita;ŝparado;kritika;settings;preferences;buttons;sleep;hibernate;battery;suspend;shutdown;brightness;laptop lid;lock screen;plugged in;saving;critical;"
+
+#: common/xfpm-common.c:127
+msgid "translator-credits"
+msgstr "Robin van der Vliet <info@robinvandervliet.com>"
+
+#: common/xfpm-power-common.c:39 common/xfpm-power-common.c:66
+msgid "Battery"
+msgstr "Baterio"
+
+#: common/xfpm-power-common.c:41
+msgid "Uninterruptible Power Supply"
+msgstr "Daŭra kurentprovizo"
+
+#: common/xfpm-power-common.c:43
+msgid "Line power"
+msgstr "Kurentlinio"
+
+#: common/xfpm-power-common.c:45
+msgid "Headphones"
+msgstr "Aŭdiloj"
+
+#: common/xfpm-power-common.c:47
+msgid "Headset"
+msgstr "Kapaŭskultilo"
+
+#: common/xfpm-power-common.c:49
+msgid "Mouse"
+msgstr "Muso"
+
+#: common/xfpm-power-common.c:51
+msgid "Keyboard"
+msgstr "Klavaro"
+
+#: common/xfpm-power-common.c:53
+msgid "Monitor"
+msgstr "Ekrano"
+
+#: common/xfpm-power-common.c:55
+msgid "PDA"
+msgstr "Poŝkomputilo"
+
+#: common/xfpm-power-common.c:57
+msgid "Phone"
+msgstr "Telefono"
+
+#: common/xfpm-power-common.c:59
+msgid "Tablet"
+msgstr "Tabuleto"
+
+#: common/xfpm-power-common.c:61 common/xfpm-power-common.c:302
+msgid "Computer"
+msgstr "Komputilo"
+
+#: common/xfpm-power-common.c:63 common/xfpm-power-common.c:79
+#: common/xfpm-power-common.c:94
+msgid "Unknown"
+msgstr "Nekonata"
+
+#: common/xfpm-power-common.c:81
+msgid "Lithium ion"
+msgstr "Litio-jona"
+
+#: common/xfpm-power-common.c:83
+msgid "Lithium polymer"
+msgstr "Litio-polimera"
+
+#: common/xfpm-power-common.c:85
+msgid "Lithium iron phosphate"
+msgstr "Litio-fera fosfata"
+
+#: common/xfpm-power-common.c:87
+msgid "Lead acid"
+msgstr "Plumbo-acida"
+
+#: common/xfpm-power-common.c:89
+msgid "Nickel cadmium"
+msgstr "Nikelo-kadmia"
+
+#: common/xfpm-power-common.c:91
+msgid "Nickel metal hydride"
+msgstr "Nikelo-metalhidrida"
+
+#: common/xfpm-power-common.c:139
+msgid "Unknown time"
+msgstr "Nekonata tempo"
+
+#: common/xfpm-power-common.c:145
+#, c-format
+msgid "%i minute"
+msgid_plural "%i minutes"
+msgstr[0] "%i minuto"
+msgstr[1] "%i minutoj"
+
+#: common/xfpm-power-common.c:153
+#, c-format
+msgid "%i hour"
+msgid_plural "%i hours"
+msgstr[0] "%i horo"
+msgstr[1] "%i horoj"
+
+#. TRANSLATOR: "%i %s %i %s" are "%i hours %i minutes"
+#. * Swap order with "%2$s %2$i %1$s %1$i if needed
+#: common/xfpm-power-common.c:157
+#, c-format
+msgid "%i %s %i %s"
+msgstr "%i %s %i %s"
+
+#: common/xfpm-power-common.c:158
+msgid "hour"
+msgid_plural "hours"
+msgstr[0] "horo"
+msgstr[1] "horoj"
+
+#: common/xfpm-power-common.c:159
+msgid "minute"
+msgid_plural "minutes"
+msgstr[0] "minuto"
+msgstr[1] "minutoj"
+
+#: common/xfpm-power-common.c:338
+#, c-format
+msgid ""
+"<b>%s %s</b>\n"
+"Fully charged - %s remaining"
+msgstr "<b>%s %s</b>\nPlene ŝargita - restas %s"
+
+#: common/xfpm-power-common.c:345
+#, c-format
+msgid ""
+"<b>%s %s</b>\n"
+"Fully charged"
+msgstr "<b>%s %s</b>\nPlene ŝargita"
+
+#: common/xfpm-power-common.c:354
+#, c-format
+msgid ""
+"<b>%s %s</b>\n"
+"%0.0f%% - %s until full"
+msgstr "<b>%s %s</b>\n%0.0f%% - %s ĝis plena ŝargo"
+
+#: common/xfpm-power-common.c:362 common/xfpm-power-common.c:380
+#, c-format
+msgid ""
+"<b>%s %s</b>\n"
+"%0.0f%%"
+msgstr "<b>%s %s</b>\n%0.0f%%"
+
+#: common/xfpm-power-common.c:372
+#, c-format
+msgid ""
+"<b>%s %s</b>\n"
+"%0.0f%% - %s remaining"
+msgstr "<b>%s %s</b>\n%0.0f%% - restas %s"
+
+#: common/xfpm-power-common.c:387
+#, c-format
+msgid ""
+"<b>%s %s</b>\n"
+"Waiting to charge (%0.0f%%)"
+msgstr "<b>%s %s</b>\nAtendas ŝargadon (%0.0f%%)"
+
+#: common/xfpm-power-common.c:393
+#, c-format
+msgid ""
+"<b>%s %s</b>\n"
+"Waiting to discharge (%0.0f%%)"
+msgstr "<b>%s %s</b>\nAtendas malŝargadon (%0.0f%%)"
+
+#: common/xfpm-power-common.c:399
+#, c-format
+msgid ""
+"<b>%s %s</b>\n"
+"is empty"
+msgstr "<b>%s %s</b>\nestas malplena"
+
+#: common/xfpm-power-common.c:404
+#, c-format
+msgid ""
+"<b>%s %s</b>\n"
+"Current charge: %0.0f%%"
+msgstr "<b>%s %s</b>\nNuna ŝargo: %0.0f%%"
+
+#. On the 2nd line we want to know if the power cord is plugged
+#. * in or not
+#: common/xfpm-power-common.c:414
+#, c-format
+msgid ""
+"<b>%s %s</b>\n"
+"%s"
+msgstr "<b>%s %s</b>\n%s"
+
+#: common/xfpm-power-common.c:415
+msgid "Not plugged in"
+msgstr "Ne konektita al kurento"
+
+#. Desktop pc with no battery, just display the vendor and model,
+#. * which will probably just be Computer
+#: common/xfpm-power-common.c:421
+#, c-format
+msgid "<b>%s %s</b>"
+msgstr "<b>%s %s</b>"
+
+#. unknown device state, just display the percentage
+#: common/xfpm-power-common.c:426
+#, c-format
+msgid ""
+"<b>%s %s</b>\n"
+"Unknown state"
+msgstr "<b>%s %s</b>\nNekonata stato"
+
+#: src/xfpm-power.c:287
+msgid "Do you want to put it to sleep anyway?"
+msgstr "Ĉu vi tamen volas dormetigi ĝin?"
+
+#: src/xfpm-power.c:292
+#, c-format
+msgid ""
+"These apps are currently preventing the system from going to sleep automatically:\n"
+"%s\n"
+"%s"
+msgstr "Tiuj ĉi aplikaĵoj nun malhelpas, ke la sistemo aŭtomate ekdormetu:\n%s\n%s"
+
+#: src/xfpm-power.c:299
+#, c-format
+msgid ""
+"Presentation mode is currently preventing the system from going to sleep automatically.\n"
+"%s"
+msgstr "La prezenta reĝimo nun malhelpas, ke la sistemo aŭtomate ekdormetu.\n%s"
+
+#: src/xfpm-power.c:304
+#, c-format
+msgid ""
+"This fullscreened window is currently preventing the system from going to sleep automatically:\n"
+"%s\n"
+"%s"
+msgstr "Tiu ĉi plenekrana fenestro nun malhelpas, ke la sistemo aŭtomate ekdormetu:\n%s\n%s"
+
+#: src/xfpm-power.c:310
+#, c-format
+msgid ""
+"An unknown reason is currently preventing the system from going to sleep automatically.\n"
+"%s"
+msgstr "Nekonata kialo nun malhelpas, ke la sistemo aŭtomate ekdormetu.\n%s"
+
+#: src/xfpm-power.c:343
+msgid ""
+"None of the screen lock tools ran successfully, the screen will not be locked.\n"
+"Do you still want to continue to suspend the system?"
+msgstr "Neniu el la iloj por ŝlosi la ekranon sukcese ruliĝis, la ekrano ne estos ŝlosita.\nĈu vi tamen volas daŭrigi la haltetigon de la sistemo?"
+
+#: src/xfpm-power.c:544
+msgid "Hibernate the system"
+msgstr "Pasivumigi la sistemon"
+
+#: src/xfpm-power.c:556
+msgid "Suspend the system"
+msgstr "Haltetigi la sistemon"
+
+#: src/xfpm-power.c:568
+msgid "Hybrid sleep the system"
+msgstr "Hibride dormetigi la sistemon"
+
+#: src/xfpm-power.c:580
+msgid "Suspend then hibernate the system"
+msgstr "Haltetigi kaj poste pasivumigi la sistemon"
+
+#: src/xfpm-power.c:600
+msgid "Shutdown the system"
+msgstr "Malŝalti la sistemon"
+
+#: src/xfpm-power.c:613 src/xfpm-power.c:654
+msgid "System is running on low power. Save your work to avoid losing data"
+msgstr "La sistemo funkcias kun malmulta energio. Konservu vian laboron por eviti perdon de datumoj"
+
+#: src/xfpm-power.c:698
+msgid "Cancel"
+msgstr "Nuligi"
+
+#: src/xfpm-power.c:819
+msgid "System is running on low power"
+msgstr "La sistemo funkcias kun malmulta energio"
+
+#: src/xfpm-power.c:834
+#, c-format
+msgid ""
+"Your %s charge level is low\n"
+"Estimated time left %s"
+msgstr "La ŝargonivelo de via %s estas malalta\nTaksata restanta tempo %s"
+
+#: src/xfpm-power.c:1792 src/xfpm-power.c:1836 src/xfpm-power.c:1872
+#: src/xfpm-power.c:1906 src/xfpm-power.c:1940 src/xfpm-power.c:1973
+msgid "Permission denied"
+msgstr "Permeso malakceptita"
+
+#: src/xfpm-power.c:1881
+msgid "Hibernate not supported"
+msgstr "Pasivumigo ne estas subtenata"
+
+#: src/xfpm-power.c:1915
+msgid "Suspend not supported"
+msgstr "Haltetigo ne estas subtenata"
+
+#: src/xfpm-power.c:1949
+msgid "Hybrid sleep not supported"
+msgstr "Hibrida dormeto ne estas subtenata"
+
+#: src/xfpm-power.c:1981
+msgid "Suspend then hibernate not supported"
+msgstr "Haltetigo kun posta pasivumigo ne estas subtenata"
+
+#: src/xfpm-backlight.c:132 panel-plugin/power-manager-button.c:735
+#, c-format
+msgid "Brightness: %.0f%%"
+msgstr "Brileco: %.0f%%"
+
+#: src/xfpm-battery.c:95 src/xfpm-battery.c:147
+#, c-format
+msgid "Your %s is fully charged"
+msgstr "Via %s estas plene ŝargita"
+
+#: src/xfpm-battery.c:98 src/xfpm-battery.c:150
+#, c-format
+msgid "Your %s is charging"
+msgstr "Via %s ŝargiĝas"
+
+#: src/xfpm-battery.c:108
+#, c-format
+msgid ""
+"%s (%i%%)\n"
+"%s until fully charged"
+msgstr "%s (%i%%)\n%s ĝis plena ŝargo"
+
+#: src/xfpm-battery.c:117 src/xfpm-battery.c:153
+#, c-format
+msgid "Your %s is discharging"
+msgstr "Via %s malŝargiĝas"
+
+#: src/xfpm-battery.c:119
+#, c-format
+msgid "System is running on %s power"
+msgstr "La sistemo funkcias per %s"
+
+#: src/xfpm-battery.c:129
+#, c-format
+msgid ""
+"%s (%i%%)\n"
+"Estimated time left is %s"
+msgstr "%s (%i%%)\nTaksata restanta tempo estas %s"
+
+#: src/xfpm-battery.c:136 src/xfpm-battery.c:156
+#, c-format
+msgid "Your %s is empty"
+msgstr "Via %s estas malplena"
+
+#: src/xfpm-kbd-backlight.c:136
+#, c-format
+msgid "Keyboard Brightness: %.0f%%"
+msgstr "Brileco de klavaro: %.0f%%"
+
+#: src/xfpm-main.c:87
+msgid "With policykit support\n"
+msgstr "Kun subteno de policykit\n"
+
+#: src/xfpm-main.c:89
+msgid "Without policykit support\n"
+msgstr "Sen subteno de policykit\n"
+
+#: src/xfpm-main.c:108
+msgid "Can suspend"
+msgstr "Povas haltetigi"
+
+#: src/xfpm-main.c:109
+msgid "Can hibernate"
+msgstr "Povas pasivumigi"
+
+#: src/xfpm-main.c:110
+msgid "Can hybrid sleep"
+msgstr "Povas hibride dormetigi"
+
+#: src/xfpm-main.c:111
+msgid "Authorized to suspend"
+msgstr "Rajtigita haltetigi"
+
+#: src/xfpm-main.c:112
+msgid "Authorized to hibernate"
+msgstr "Rajtigita pasivumigi"
+
+#: src/xfpm-main.c:113
+msgid "Authorized to hybrid sleep"
+msgstr "Rajtigita hibride dormetigi"
+
+#: src/xfpm-main.c:114
+msgid "Authorized to shutdown"
+msgstr "Rajtigita malŝalti"
+
+#: src/xfpm-main.c:115
+msgid "Has battery"
+msgstr "Havas baterion"
+
+#: src/xfpm-main.c:116
+msgid "Has brightness panel"
+msgstr "Havas brilecan panelon"
+
+#: src/xfpm-main.c:117
+msgid "Has power button"
+msgstr "Havas ŝaltbutonon"
+
+#: src/xfpm-main.c:118
+msgid "Has hibernate button"
+msgstr "Havas pasivumigan butonon"
+
+#: src/xfpm-main.c:119
+msgid "Has sleep button"
+msgstr "Havas dormetan butonon"
+
+#: src/xfpm-main.c:120
+msgid "Has battery button"
+msgstr "Havas baterian butonon"
+
+#: src/xfpm-main.c:121
+msgid "Has LID"
+msgstr "Havas kovrilon"
+
+#: src/xfpm-main.c:242
+msgid "Daemonize"
+msgstr "Ruli kiel demono"
+
+#: src/xfpm-main.c:244
+msgid "Dump all information"
+msgstr "Eligi ĉiujn informojn"
+
+#: src/xfpm-main.c:245
+msgid "Restart the running instance of Xfce power manager"
+msgstr "Restartigi la rulantan aperon de la energiadministrilo de Xfce"
+
+#: src/xfpm-main.c:246
+msgid "Show the configuration dialog"
+msgstr "Montri la agordan dialogon"
+
+#: src/xfpm-main.c:247
+msgid "Quit any running xfce power manager"
+msgstr "Ĉesigi ĉiun rulantan energiadministrilon de Xfce"
+
+#: src/xfpm-main.c:248
+msgid "Version information"
+msgstr "Versiaj Informoj"
+
+#: src/xfpm-main.c:265
+#, c-format
+msgid "Failed to parse arguments: %s\n"
+msgstr "Ne sukcesis analizi argumentojn: %s\n"
+
+#: src/xfpm-main.c:299
+msgid "Unable to get connection to the message bus session"
+msgstr "Ne eblas konektiĝi al la seanco de la mesaĝbuso"
+
+#: src/xfpm-main.c:308 src/xfpm-main.c:360
+msgid "Xfce power manager is not running"
+msgstr "La energiadministrilo de Xfce ne estas rulanta"
+
+#: src/xfpm-main.c:399
+msgid "Another power manager is already running"
+msgstr "Alia energiadministrilo jam estas rulanta"
+
+#: src/xfpm-main.c:403
+msgid "Xfce power manager is already running"
+msgstr "La energiadministrilo de Xfce jam estas rulanta"
+
+#: src/xfpm-inhibit.c:382
+msgid "Invalid arguments"
+msgstr "Nevalidaj argumentoj"
+
+#: src/xfpm-inhibit.c:412
+msgid "Invalid cookie"
+msgstr "Nevalida kuketo"
+
+#: src/xfpm-manager.c:312
+msgid ""
+"None of the screen lock tools ran successfully, the screen will not be "
+"locked."
+msgstr "Neniu el la iloj por ŝlosi la ekranon sukcese ruliĝis, la ekrano ne estos ŝlosita."
+
+#: src/xfpm-manager.c:1086 src/xfpm-manager.c:1106
+msgid "No backlight device found"
+msgstr "Neniu fonluma aparato troviĝis"
+
+#: src/xfpm-manager.c:1089
+msgid "Cannot read the brightness level"
+msgstr "Ne eblas legi la brilecan nivelon"
+
+#: src/xfpm-manager.c:1109
+msgid "The brightness must be between 0 and 100 percent"
+msgstr "La brileco devas esti inter 0 kaj 100 procentoj"
+
+#: src/xfpm-manager.c:1112
+msgid "Cannot set the brightness level"
+msgstr "Ne eblas agordi la brilecan nivelon"
+
+#: src/xfce4-power-manager.desktop.in:4
+msgid "Power management for the Xfce desktop"
+msgstr "Energiadministrado por la labortablo Xfce"
+
+#. SECURITY:
+#. - A normal active user on the local machine does not need permission
+#. to change the backlight brightness.
+#: src/org.xfce.power.policy.in.in:21
+msgid "Modify the laptop display brightness"
+msgstr "Ŝanĝi la brilecon de la tekokomputila ekrano"
+
+#: src/org.xfce.power.policy.in.in:22
+msgid "Authentication is required to modify the laptop display brightness"
+msgstr "Aŭtentigo estas necesa por ŝanĝi la brilecon de la tekokomputila ekrano"
+
+#. SECURITY:
+#. - A normal active user on the local machine does not need permission
+#. to suspend or hibernate their system.
+#: src/org.xfce.power.policy.in.in:36
+msgid "Suspend or hibernate the system"
+msgstr "Haltetigi aŭ pasivumigi la sistemon"
+
+#: src/org.xfce.power.policy.in.in:37
+msgid ""
+"Authentication is required to place the system in suspend or hibernate mode"
+msgstr "Aŭtentigo estas necesa por haltetigi aŭ pasivumigi la sistemon"
+
+#. Odds are this is a desktop without any batteries attached
+#: panel-plugin/power-manager-button.c:274
+msgid "Display battery levels for attached devices"
+msgstr "Montri bateriajn nivelojn de konektitaj aparatoj"
+
+#. Translators this is to display which app is inhibiting
+#. * power in the plugin menu. Example:
+#. * VLC is currently inhibiting power management
+#: panel-plugin/power-manager-button.c:1271
+#, c-format
+msgid "%s is currently inhibiting power management"
+msgstr "%s nun malebligas la energiadministradon"
+
+#: panel-plugin/power-manager-button.c:1343
+msgid "_Clear inhibitors"
+msgstr "_Vakigi malebligilojn"
+
+#: panel-plugin/power-manager-button.c:1347
+msgid "You can use this if applications fail to remove their inhibitors"
+msgstr "Vi povas uzi tion, se aplikaĵoj ne sukcesas forigi siajn malebligilojn"
+
+#: panel-plugin/power-manager-button.c:1457
+msgid "<b>Display brightness</b>"
+msgstr "<b>Ekrena brileco</b>"
+
+#: panel-plugin/power-manager-button.c:1482
+msgid "Presentation _mode"
+msgstr "Prezenta _reĝimo"
+
+#: panel-plugin/power-manager-button.c:1502
+msgid "_Settings..."
+msgstr "_Agordoj…"
+
+#: panel-plugin/power-manager-dialog.c:177
+msgid "None"
+msgstr "Nenio"
+
+#: panel-plugin/power-manager-dialog.c:177
+msgid "Percentage"
+msgstr "Elcento"
+
+#: panel-plugin/power-manager-dialog.c:177
+msgid "Remaining time"
+msgstr "Restanta tempo"
+
+#: panel-plugin/power-manager-dialog.c:177
+msgid "Percentage and remaining time"
+msgstr "Elcento kaj restanta tempo"
+
+#: panel-plugin/power-manager-dialog.c:183
+msgid "Power Manager Plugin Settings"
+msgstr "Agordoj de la energiadministrila kromprogramo"
+
+#. show-panel-label setting
+#: panel-plugin/power-manager-dialog.c:207
+msgid "Show label:"
+msgstr "Montri etikedon:"
+
+#: panel-plugin/power-manager-dialog.c:240
+msgid "Show 'Presentation mode' indicator:"
+msgstr "Montri indikilon de 'Prezenta reĝimo':"
+
+#: panel-plugin/power-manager-plugin.desktop.in:4
+msgid "Power Manager Plugin"
+msgstr "Energiadministrila kromprogramo"
+
+#: panel-plugin/power-manager-plugin.desktop.in:5
+msgid ""
+"Display the battery levels of your devices and control the brightness of "
+"your display"
+msgstr "Montri la bateriajn nivelojn de viaj aparatoj kaj regi la brilecon de via ekrano"
+
+#: data/appdata/org.xfce.PowerManager.appdata.xml.in:7
+msgid "Xfce power manager"
+msgstr "Energiadministrilo de Xfce"
+
+#: data/appdata/org.xfce.PowerManager.appdata.xml.in:8
+msgid "Manage and reduce power consumption of computer and devices"
+msgstr "Administri kaj redukti la energikonsumon de komputilo kaj aparatoj"
+
+#: data/appdata/org.xfce.PowerManager.appdata.xml.in:11
+msgid ""
+"Xfce power manager manages the power sources on the computer and the devices"
+" that can be controlled to reduce their power consumption (such as LCD "
+"brightness level, monitor sleep, CPU frequency scaling)."
+msgstr "La energiadministrilo de Xfce administras la kurentfontojn de la komputilo kaj la aparatojn, kiujn eblas regi por redukti ilian energikonsumon (ekzemple brileco de LCD-ekrano, dormeto de ekrano, frekvenca skalado de ĉefprocesoro)."
+
+#: data/appdata/org.xfce.PowerManager.appdata.xml.in:16
+msgid ""
+"In addition, Xfce power manager provides a set of freedesktop-compliant DBus"
+" interfaces to inform other applications about current power level so that "
+"they can adjust their power consumption, and it provides the inhibit "
+"interface which allows applications to prevent automatic sleep actions via "
+"the power manager; as an example, the operating system’s package manager "
+"should make use of this interface while it is performing update operations."
+msgstr "Krome la energiadministrilo de Xfce provizas aron da DBus-interfacoj konformaj al freedesktop, por informi aliajn aplikaĵojn pri la nuna energinivelo, tiel ke ili povu adapti sian energikonsumon, kaj ĝi provizas interfacon de malebligo, per kiu aplikaĵoj povas malhelpi aŭtomatajn dormetajn agojn fare de la energiadministrilo; ekzemple la pakaĵadministrilo de la operaciumo uzu tiun interfacon dum ĝisdatigoj."
+
+#: data/appdata/org.xfce.PowerManager.appdata.xml.in:23
+msgid ""
+"Xfce power manager also provides a plugin for the Xfce and LXDE panels to "
+"control LCD brightness levels and to monitor battery and device charge "
+"levels."
+msgstr "La energiadministrilo de Xfce ankaŭ provizas kromprogramon por la paneloj de Xfce kaj LXDE por regi la brilecon de LCD-ekrano kaj observi la ŝargonivelojn de baterio kaj aparatoj."
+
+#: data/appdata/org.xfce.PowerManager.appdata.xml.in:34
+msgid "Screenshot of the Xfce Power Manager User Interface"
+msgstr "Ekrankopio de la fasado de la energiadministrilo de Xfce"
