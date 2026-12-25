@@ -39,6 +39,10 @@
 #include <upower.h>
 #include <xfconf/xfconf.h>
 
+#ifdef ENABLE_X11
+#include <gdk/gdkx.h>
+#endif
+
 #ifdef ENABLE_WAYLAND
 #include "protocols/idle-inhibit-unstable-v1-client.h"
 
@@ -91,6 +95,9 @@ struct PowerManagerButtonPrivate
 
   /* filter range value changed events for snappier UI feedback */
   guint set_level_timeout;
+
+  /* sum of smooth scroll deltas that did not give a volume step yet */
+  gdouble scroll_delta_y;
 };
 
 typedef struct
@@ -709,6 +716,63 @@ power_manager_button_remove_all_devices (PowerManagerButton *button)
   }
 }
 
+/*
+ * Get the volume step for a scroll event.
+ * The function returns 1 to increase the volume, -1 to decrease the volume,
+ * or 0 to keep the volume.
+ *
+ * A discrete event (GDK_SCROLL_UP or GDK_SCROLL_DOWN) gives one step.
+ *
+ * A smooth event (GDK_SCROLL_SMOOTH) comes from a touchpad or a trackpoint.
+ * On Wayland, it also comes from a mouse wheel. The function adds delta_y
+ * to accumulated_delta. When the absolute sum is 1.0 or more, the function
+ * gives one step and keeps only the fractional part of the sum.
+ * The function gives a maximum of one step for each event. Thus one wheel
+ * notch gives one step, also when the notch has a delta of more than 1.0.
+ */
+static gint
+power_manager_button_scroll_event_get_step (GdkEventScroll *event,
+                                            gdouble *accumulated_delta)
+{
+  gint step;
+
+  g_return_val_if_fail (event != NULL, 0);
+  g_return_val_if_fail (accumulated_delta != NULL, 0);
+
+  switch (event->direction)
+  {
+    case GDK_SCROLL_UP:
+      return 1;
+
+    case GDK_SCROLL_DOWN:
+      return -1;
+
+    case GDK_SCROLL_SMOOTH:
+      break;
+
+    default:
+      return 0;
+  }
+
+  /* When the scroll direction changes, start a new sum */
+  if ((*accumulated_delta > 0.0 && event->delta_y < 0.0)
+      || (*accumulated_delta < 0.0 && event->delta_y > 0.0))
+    *accumulated_delta = 0.0;
+
+  *accumulated_delta += event->delta_y;
+
+  if (ABS (*accumulated_delta) < 1.0)
+    return 0;
+
+  /* A positive delta_y scrolls down. Scroll down decreases the volume. */
+  step = (*accumulated_delta > 0.0) ? -1 : 1;
+
+  /* Remove the integer part and keep the fractional part */
+  *accumulated_delta -= (gint) *accumulated_delta;
+
+  return step;
+}
+
 static gboolean
 power_manager_button_scroll_brightness (PowerManagerButton *button,
                                         GdkEventScroll *ev,
@@ -717,10 +781,12 @@ power_manager_button_scroll_brightness (PowerManagerButton *button,
   if (button->priv->brightness == NULL)
     return FALSE;
 
-  if (ev->direction == GDK_SCROLL_UP || ev->direction == GDK_SCROLL_DOWN)
+  gint step = power_manager_button_scroll_event_get_step (ev, &button->priv->scroll_delta_y);
+
+  if (step != 0)
   {
-    gboolean (*scroll_brightness) (XfpmBrightness *) = ev->direction == GDK_SCROLL_UP ? xfpm_brightness_increase
-                                                                                      : xfpm_brightness_decrease;
+    gboolean (*scroll_brightness) (XfpmBrightness *) = step > 0 ? xfpm_brightness_increase
+                                                                : xfpm_brightness_decrease;
     if (scroll_brightness (button->priv->brightness))
     {
       gint32 level;
@@ -881,8 +947,20 @@ power_manager_button_init (PowerManagerButton *button)
                                    -1, NULL);
   gtk_style_context_add_provider (GTK_STYLE_CONTEXT (gtk_widget_get_style_context (GTK_WIDGET (button))),
                                   GTK_STYLE_PROVIDER (css_provider), GTK_STYLE_PROVIDER_PRIORITY_APPLICATION);
-  /* Intercept scroll events */
-  gtk_widget_add_events (GTK_WIDGET (button), GDK_SCROLL_MASK);
+
+  /* Intercept scroll events. Wayland sends touchpad and trackpoint
+   * scroll only as smooth events, thus also request smooth events. */
+  GdkEventMask event_mask = GDK_SCROLL_MASK | GDK_SMOOTH_SCROLL_MASK;
+#ifdef ENABLE_X11
+  /* see https://gitlab.xfce.org/xfce/xfwm4/-/issues/641 */
+  if (GDK_IS_X11_DISPLAY (gdk_display_get_default ()))
+  {
+    const gchar *wm_name = gdk_x11_screen_get_window_manager_name (gdk_screen_get_default ());
+    if (g_strcmp0 (wm_name, "Xfwm4") == 0 || g_strcmp0 (wm_name, "unknown") == 0)
+      event_mask &= ~GDK_SMOOTH_SCROLL_MASK;
+  }
+#endif
+  gtk_widget_add_events (GTK_WIDGET (button), event_mask);
 
   if (button->priv->upower != NULL)
   {

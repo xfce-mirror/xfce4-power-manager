@@ -359,6 +359,7 @@ xfpm_scale_menu_item_new_with_range (gdouble min,
 
   gtk_widget_add_events (GTK_WIDGET (menuitem),
                          GDK_SCROLL_MASK
+                           | GDK_SMOOTH_SCROLL_MASK
                            | GDK_POINTER_MOTION_MASK
                            | GDK_BUTTON_MOTION_MASK);
 
