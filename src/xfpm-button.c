@@ -46,7 +46,7 @@
 #include <libxfce4ui/libxfce4ui.h>
 
 /* the portal needs an installed desktop file to identify the app */
-#define XFPM_PORTAL_APP_ID "xfce4-power-manager-settings"
+#define XFPM_APP_ID "xfce4-power-manager-settings"
 #endif
 
 static void
@@ -68,7 +68,7 @@ static const struct
   XfpmButtonKey key;
   guint16 mask;
   gboolean brightness;
-} xfpm_portal_keys[] = {
+} xfpm_shortcut_keys[] = {
   { "XF86PowerOff", BUTTON_POWER_OFF, POWER_KEY, FALSE },
   { "XF86Hibernate", BUTTON_HIBERNATE, HIBERNATE_KEY, FALSE },
   { "XF86Suspend", BUTTON_HIBERNATE, HIBERNATE_KEY, FALSE },
@@ -90,7 +90,7 @@ struct XfpmButtonPrivate
   Display *xdisplay;
 #endif
 #ifdef ENABLE_WAYLAND
-  XfceShortcutsPortal *portal;
+  XfceShortcutsManager *shortcuts_manager;
 #endif
   GdkDisplay *gdisplay;
   gboolean handle_brightness_keys;
@@ -391,32 +391,35 @@ xfpm_button_setup (XfpmButton *button)
 
 #ifdef ENABLE_WAYLAND
 static void
-xfpm_button_portal_activated (XfceShortcutsPortal *portal,
-                              const gchar *id,
-                              XfpmButton *button)
+xfpm_button_shortcut_activated (XfceShortcutsManager *manager,
+                                const gchar *id,
+                                guint64 timestamp,
+                                const gchar *token,
+                                XfpmButton *button)
 {
-  for (guint i = 0; i < G_N_ELEMENTS (xfpm_portal_keys); i++)
+  for (guint i = 0; i < G_N_ELEMENTS (xfpm_shortcut_keys); i++)
   {
-    if (g_strcmp0 (xfpm_portal_keys[i].name, id) == 0)
+    if (g_strcmp0 (xfpm_shortcut_keys[i].name, id) == 0)
     {
-      XFPM_DEBUG_ENUM (xfpm_portal_keys[i].key, XFPM_TYPE_BUTTON_KEY, "Key press");
-      g_signal_emit (G_OBJECT (button), signals[BUTTON_PRESSED], 0, xfpm_portal_keys[i].key);
+      XFPM_DEBUG_ENUM (xfpm_shortcut_keys[i].key, XFPM_TYPE_BUTTON_KEY, "Key press");
+      g_signal_emit (G_OBJECT (button), signals[BUTTON_PRESSED], 0, xfpm_shortcut_keys[i].key);
     }
   }
 }
 
 static void
-xfpm_button_portal_error (XfceShortcutsPortal *portal,
-                          const GError *error,
-                          XfpmButton *button)
+xfpm_button_shortcut_error (XfceShortcutsManager *manager,
+                            const gchar *id,
+                            const GError *error,
+                            XfpmButton *button)
 {
-  g_warning ("Power and brightness keys are not available: %s", error->message);
+  g_warning ("Failed to register shortcut key %s: %s", id, error->message);
   button->priv->mapped_buttons = 0;
 }
 
 static gboolean
-xfpm_button_portal_has_key (GdkKeymap *keymap,
-                            const gchar *name)
+xfpm_button_shortcut_has_key (GdkKeymap *keymap,
+                              const gchar *name)
 {
   GdkKeymapKey *keys = NULL;
   gint n_keys = 0;
@@ -427,32 +430,38 @@ xfpm_button_portal_has_key (GdkKeymap *keymap,
 }
 
 static void
-xfpm_button_update_portal (XfpmButton *button)
+xfpm_button_update_shortcuts (XfpmButton *button)
 {
   GdkKeymap *keymap = gdk_keymap_get_for_display (gdk_display_get_default ());
-  const gchar *names[G_N_ELEMENTS (xfpm_portal_keys) + 1];
-  guint n_names = 0;
 
   /* like on X11, only the keys present in the keymap count as mapped */
   button->priv->mapped_buttons = 0;
-  for (guint i = 0; i < G_N_ELEMENTS (xfpm_portal_keys); i++)
+  for (guint i = 0; i < G_N_ELEMENTS (xfpm_shortcut_keys); i++)
   {
-    if (xfpm_portal_keys[i].brightness && !button->priv->handle_brightness_keys)
-      XFPM_DEBUG ("Not registering %s: brightness keys are not handled", xfpm_portal_keys[i].name);
-    else if (!xfpm_button_portal_has_key (keymap, xfpm_portal_keys[i].name))
-      XFPM_DEBUG ("Not registering %s: not in the keymap", xfpm_portal_keys[i].name);
+    GError *error = NULL;
+    if (xfpm_shortcut_keys[i].brightness && !button->priv->handle_brightness_keys)
+      XFPM_DEBUG ("Not registering %s: brightness keys are not handled", xfpm_shortcut_keys[i].name);
+    else if (!xfpm_button_shortcut_has_key (keymap, xfpm_shortcut_keys[i].name))
+      XFPM_DEBUG ("Not registering %s: not in the keymap", xfpm_shortcut_keys[i].name);
+    else if (!xfce_shortcuts_manager_add_shortcut (button->priv->shortcuts_manager,
+                                                   NULL,
+                                                   xfpm_shortcut_keys[i].name,
+                                                   xfpm_shortcut_keys[i].name,
+                                                   xfpm_shortcut_keys[i].name,
+                                                   FALSE,
+                                                   &error))
+    {
+      g_warning ("Failed to add shortcut key %s: %s", xfpm_shortcut_keys[i].name, error->message);
+      g_error_free (error);
+    }
     else
     {
-      XFPM_DEBUG ("Registering %s", xfpm_portal_keys[i].name);
-      names[n_names++] = xfpm_portal_keys[i].name;
-      button->priv->mapped_buttons |= xfpm_portal_keys[i].mask;
+      XFPM_DEBUG ("Registering %s", xfpm_shortcut_keys[i].name);
+      button->priv->mapped_buttons |= xfpm_shortcut_keys[i].mask;
     }
   }
-  names[n_names] = NULL;
-  XFPM_DEBUG ("Registering %u keys with the global shortcuts portal", n_names);
 
-  /* each key is both the shortcut ID and its preferred trigger */
-  xfce_shortcuts_portal_set_shortcuts (button->priv->portal, names, names);
+  xfce_shortcuts_manager_commit (button->priv->shortcuts_manager, NULL);
 }
 #endif
 
@@ -493,10 +502,19 @@ xfpm_button_init (XfpmButton *button)
 #ifdef ENABLE_WAYLAND
   if (GDK_IS_WAYLAND_DISPLAY (gdk_display_get_default ()))
   {
-    button->priv->portal = xfce_shortcuts_portal_new (XFPM_PORTAL_APP_ID);
-    g_signal_connect (button->priv->portal, "activated", G_CALLBACK (xfpm_button_portal_activated), button);
-    g_signal_connect (button->priv->portal, "error", G_CALLBACK (xfpm_button_portal_error), button);
-    xfpm_button_update_portal (button);
+    GError *error = NULL;
+    button->priv->shortcuts_manager = xfce_shortcuts_manager_new (XFPM_APP_ID, &error);
+    if (button->priv->shortcuts_manager == NULL)
+    {
+      g_warning ("Failed to create the shortcuts manager: %s", error->message);
+      g_error_free (error);
+    }
+    else
+    {
+      g_signal_connect (button->priv->shortcuts_manager, "activated", G_CALLBACK (xfpm_button_shortcut_activated), button);
+      g_signal_connect (button->priv->shortcuts_manager, "error", G_CALLBACK (xfpm_button_shortcut_error), button);
+      xfpm_button_update_shortcuts (button);
+    }
   }
 #endif
 }
@@ -505,7 +523,7 @@ static void
 xfpm_button_finalize (GObject *object)
 {
 #ifdef ENABLE_WAYLAND
-  g_clear_object (&XFPM_BUTTON (object)->priv->portal);
+  g_clear_object (&XFPM_BUTTON (object)->priv->shortcuts_manager);
 #endif
   G_OBJECT_CLASS (xfpm_button_parent_class)->finalize (object);
 }
@@ -574,8 +592,8 @@ xfpm_button_set_handle_brightness_keys (XfpmButton *button,
     }
 #endif
 #ifdef ENABLE_WAYLAND
-    if (button->priv->portal != NULL)
-      xfpm_button_update_portal (button);
+    if (button->priv->shortcuts_manager != NULL)
+      xfpm_button_update_shortcuts (button);
 #endif
   }
 }
