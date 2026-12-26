@@ -36,6 +36,10 @@
 #include <gdk/gdkwayland.h>
 #endif
 
+#ifdef HAVE_LIBXFCE4PANEL
+#include <libxfce4panel/libxfce4panel.h>
+#endif
+
 #include <libxfce4util/libxfce4util.h>
 
 const gchar *
@@ -116,19 +120,24 @@ xfpm_about (void)
     NULL,
   };
 
-  gtk_show_about_dialog (NULL,
-                         "copyright", "Copyright \302\251 2008-" COPYRIGHT_YEAR " The Xfce development team",
-                         "destroy-with-parent", TRUE,
-                         "authors", authors,
-                         "artists", artists,
-                         "documenters", documenters,
-                         "license", XFCE_LICENSE_GPL,
-                         "program-name", PACKAGE_NAME,
-                         "translator-credits", _("translator-credits"),
-                         "version", VERSION_FULL,
-                         "website", "https://docs.xfce.org/xfce/xfce4-power-manager/start",
-                         "logo-icon-name", "org.xfce.powermanager",
-                         NULL);
+#ifdef HAVE_LIBXFCE4PANEL
+  xfce_panel_gtk_show_about_dialog (
+#else
+  gtk_show_about_dialog (
+    NULL,
+#endif
+    "copyright", "Copyright \302\251 2008-" COPYRIGHT_YEAR " The Xfce development team",
+    "destroy-with-parent", TRUE,
+    "authors", authors,
+    "artists", artists,
+    "documenters", documenters,
+    "license", XFCE_LICENSE_GPL,
+    "program-name", PACKAGE_NAME,
+    "translator-credits", _("translator-credits"),
+    "version", VERSION_FULL,
+    "website", "https://docs.xfce.org/xfce/xfce4-power-manager/start",
+    "logo-icon-name", "org.xfce.powermanager",
+    NULL);
 }
 
 GdkPixbuf *

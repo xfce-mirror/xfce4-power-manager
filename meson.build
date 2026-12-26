@@ -34,6 +34,7 @@ dependency_versions = {
   'wayland': '>= 1.22',
   'wayland-protocols': '>= 1.45',
 
+  'libxfce4panel': '>= 4.21.4',
   'polkit': '>= 124',
 }
 
@@ -111,7 +112,10 @@ if not enable_x11 and not enable_wayland
   error('At least one of the X11 and Wayland backends must be enabled')
 endif
 
-libxfce4panel = dependency('libxfce4panel-2.0', version: dependency_versions['xfce4'], required: get_option('panel-plugin'))
+libxfce4panel = dependency('libxfce4panel-2.0', version: dependency_versions['libxfce4panel'], required: get_option('panel-plugin'))
+if libxfce4panel.found()
+  feature_cflags += '-DHAVE_LIBXFCE4PANEL=1'
+endif
 polkit = dependency('polkit-gobject-1', version: dependency_versions['polkit'], required: get_option('polkit'))
 if polkit.found()
   feature_cflags += '-DHAVE_POLKIT=1'

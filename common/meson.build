@@ -68,6 +68,7 @@ libxfpmcommon = static_library(
     glib,
     gtk,
     libnotify,
+    libxfce4panel,
     libxfce4util,
     upower_glib,
     xfconf,
