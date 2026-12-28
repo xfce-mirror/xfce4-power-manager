@@ -250,6 +250,10 @@ main (int argc,
     { NULL },
   };
 
+  /* Initialize */
+  xfce_textdomain (GETTEXT_PACKAGE, LOCALEDIR, "UTF-8");
+  g_set_application_name (PACKAGE_NAME);
+
   /* Parse the options */
   octx = g_option_context_new ("");
   g_option_context_set_ignore_unknown_options (octx, TRUE);
@@ -279,11 +283,6 @@ main (int argc,
   {
     g_critical ("Could not daemonize");
   }
-
-  /* Initialize */
-  xfce_textdomain (GETTEXT_PACKAGE, LOCALEDIR, "UTF-8");
-
-  g_set_application_name (PACKAGE_NAME);
 
   if (!gtk_init_check (&argc, &argv))
   {
